@@ -1088,11 +1088,14 @@ $('cform').addEventListener('submit',async e=>{
   const n=$('cname').value.trim(),em=$('cemail').value.trim(),m=$('cmsg').value.trim();
   const btn=$('csend'),st=$('cst'),lab=$('csendT');
   btn.disabled=true;btn.classList.add('load');lab.textContent='Sending…';st.className='st';st.textContent='';
-  const controller=new AbortController();
-  const timeout=setTimeout(()=>controller.abort(),18000);
+  /* Do not abort a slow request: FormSubmit may still be processing it. */
+  const waitingNotice=setTimeout(()=>{
+    st.className='st';
+    st.textContent='Still sending… please keep this page open.';
+  },18000);
   try{
     const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{
-      method:'POST',mode:'cors',cache:'no-store',signal:controller.signal,
+      method:'POST',mode:'cors',cache:'no-store',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({name:n,email:em,message:m,_subject:'Portfolio message from '+n,_replyto:em,_template:'table',_captcha:'false'})
     });
@@ -1104,12 +1107,12 @@ $('cform').addEventListener('submit',async e=>{
     const local=location.protocol==='file:';
     const why=local
       ?'The form can only send when the site is online (not opened as a local file).'
-      :(err&&err.name==='AbortError'?'The request timed out. Please try again or use the email link below.':(err&&err.message&&err.message!=='Failed to fetch'?err.message:'Network problem or form not activated yet.'));
+      :(err&&err.message&&err.message!=='Failed to fetch'?err.message:'Could not confirm the submission because of a network problem. Please check your inbox before trying again.');
     const mailto='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hello from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+em+')');
     st.className='st bad';
     st.innerHTML=esc(why)+' <a href="'+mailto+'">Send via your email app instead</a>';
   }finally{
-    clearTimeout(timeout);
+    clearTimeout(waitingNotice);
     btn.disabled=false;btn.classList.remove('load');lab.textContent='Send message ↗';
   }
 });
