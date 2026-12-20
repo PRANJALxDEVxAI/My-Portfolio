@@ -1,1449 +1,1121 @@
-<!DOCTYPE html><html lang="en" class="dark"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pranjal Gupta | Developer Portfolio</title>
-  <meta name="description" content="Portfolio of Pranjal Gupta - Programmer, Developer and Technology Enthusiast.">
-  <meta name="theme-color" content="#09090B">
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config" data-stitch-original-src="6c9765791d5f8257===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'brand-crimson': '#FF2E54',
-        'brand-cyan': '#00E5FF',
-        'brand-void': '#09090B',
-        'brand-emerald': '#34E39A',
-        'light-primary': '#BA0033',
-        'light-on-primary': '#FFFFFF',
-        'light-primary-container': '#E51344',
-        'light-on-primary-container': '#FFFBFF',
-        'light-secondary': '#006875',
-        'light-on-secondary': '#FFFFFF',
-        'light-secondary-container': '#00E3FD',
-        'light-on-secondary-container': '#00616D',
-        'light-tertiary': '#00694B',
-        'light-on-tertiary': '#FFFFFF',
-        'light-error': '#BA1A1A',
-        'light-on-error': '#FFFFFF',
-        'light-surface': '#FCF8FB',
-        'light-surface-container-lowest': '#FFFFFF',
-        'light-surface-container-low': '#F6F2F5',
-        'light-surface-container': '#F0EDF0',
-        'light-surface-container-high': '#EAE7EA',
-        'light-on-surface': '#1C1B1D',
-        'light-on-surface-variant': '#5D3F40',
-        'light-outline': '#916E6F',
-        'light-outline-variant': '#E6BDBD',
-        'dark-primary': '#FFB3B5',
-        'dark-on-primary': '#680018',
-        'dark-primary-container': '#FF5166',
-        'dark-on-primary-container': '#47000E',
-        'dark-secondary': '#BDF4FF',
-        'dark-on-secondary': '#00363D',
-        'dark-secondary-container': '#00E3FD',
-        'dark-on-secondary-container': '#00616D',
-        'dark-tertiary': '#65DCAC',
-        'dark-on-tertiary': '#003827',
-        'dark-error': '#FFB4AB',
-        'dark-on-error': '#690005',
-        'dark-surface': '#09090B',
-        'dark-surface-container-lowest': '#0E0E10',
-        'dark-surface-container-low': '#131317',
-        'dark-surface-container': '#18181D',
-        'dark-surface-container-high': '#222229',
-        'dark-on-surface': '#F4F2F6',
-        'dark-on-surface-variant': '#B4B0C2',
-        'dark-outline': '#8C879E',
-        'dark-outline-variant': '#2E2D38',
-      },
-      borderRadius: {
-        'sm': '4px',
-        'DEFAULT': '8px',
-        'md': '8px',
-        'lg': '12px',
-        'xl': '16px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '64px',
-        'page-margin': '24px',
-      },
-      fontFamily: {
-        'display': ['"Bricolage Grotesque"', 'sans-serif'],
-        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
-        'title': ['"Bricolage Grotesque"', 'sans-serif'],
-        'body': ['"DM Sans"', 'sans-serif'],
-        'label': ['"JetBrains Mono"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-xl': ['88px', { lineHeight: '88px', letterSpacing: '-3px', fontWeight: '800' }],
-        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '800' }],
-        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.8px', fontWeight: '800' }],
-        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.8px', fontWeight: '800' }],
-        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.8px', fontWeight: '700' }],
-        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.4px', fontWeight: '700' }],
-        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
-        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
-      },
-      transitionDuration: {
-        'state-change': '140ms',
-        'surface-enter': '500ms',
-        'card-snap': '220ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-        'card-snap': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
-        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
-        'card-snap': 'cubic-bezier(0.2, 0.9, 0.3, 1.2)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranjal Gupta | Developer Portfolio</title>
+<meta name="description" content="Portfolio of Pranjal Gupta - Programmer, Developer and Technology Enthusiast.">
+<meta name="theme-color" content="#08080c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<script>
+/* tiny bootstrap: enables animation states, remembers theme, and bails out safely if anything breaks */
+(function(){
+  var d=document.documentElement;
+  d.classList.add('js');
+  try{var t=localStorage.getItem('pg-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}
+  addEventListener('error',function(){d.classList.remove('js');d.classList.add('ready')});
+  setTimeout(function(){d.classList.add('ready')},4500);
+})();
 </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <script>
-    (function () {
-      var d = document.documentElement;
-      d.classList.add('js');
-      try {
-        var t = localStorage.getItem('pg-theme');
-        if (t === 'light') {
-          d.classList.remove('dark');
-        } else {
-          d.classList.add('dark');
-        }
-      } catch (e) {}
-      addEventListener('error', function () {
-        d.classList.remove('js');
-        d.classList.add('ready');
-      });
-      setTimeout(function () {
-        d.classList.add('ready');
-      }, 3500);
-    })();
-  </script>
-  <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
-      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
-      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
-    }
-    [hidden] { display: none !important; }
-    @property --ang { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-    html { scroll-behavior: smooth; }
-    body.lock { overflow: hidden; }
+<style>
+:root{
+  --bg:#08080c; --bg2:#0f0f16; --card:#12121b; --line:rgba(255,255,255,.11);
+  --ink:#f5f1ea; --mut:#a09cb2; --dim:#625f75;
+  --a:#ff5a2c; --b:#ffc83d; --c:#4de1ff;
+  --a-rgb:255,90,44; --c-rgb:77,225,255;
+  --grad:linear-gradient(100deg,var(--a),var(--b));
+  --disp:"Syne","Segoe UI",system-ui,sans-serif;
+  --body:"DM Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+[data-theme="light"]{
+  --bg:#f4efe6; --bg2:#ebe5d9; --card:#fbf8f2; --line:rgba(22,19,28,.15);
+  --ink:#16131c; --mut:#5d5869; --dim:#8e889a;
+  --a:#e8431a; --b:#d99200; --c:#0b8fb4;
+  --a-rgb:232,67,26; --c-rgb:11,143,180;
+}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
 
-    /* Preloader curtain */
-    #pre { display: none; }
-    .js #pre {
-      display: grid; position: fixed; inset: 0; z-index: 300;
-      place-items: center; transition: transform .85s cubic-bezier(.77, 0, .18, 1);
-    }
-    #pre.off { transform: translateY(-100%); }
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+::selection{background:var(--a);color:#fff}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:var(--dim);border-radius:10px}::-webkit-scrollbar-track{background:var(--bg)}
+body.lock{overflow:hidden}
 
-    /* Custom cursor (fine pointer only) */
-    #ring, #dot {
-      display: none; position: fixed; top: 0; left: 0; pointer-events: none; z-index: 250;
-      mix-blend-mode: difference;
-    }
-    #ring {
-      width: 38px; height: 38px; border: 2px solid #FFFFFF; border-radius: 50%;
-      margin: -19px 0 0 -19px;
-      transition: width .25s cubic-bezier(.2,.8,.2,1), height .25s cubic-bezier(.2,.8,.2,1), margin .25s cubic-bezier(.2,.8,.2,1), background .25s;
-    }
-    #ring.hov { width: 68px; height: 68px; margin: -34px 0 0 -34px; background: rgba(255,255,255,.16); }
-    #dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: #FFFFFF; border-radius: 50%; }
-    @media (pointer: fine) { #ring, #dot { display: block; } }
+/* grain + canvas */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.07;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+[data-theme="light"] body::after{opacity:.05}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+main{overflow-x:clip}
+#prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--grad);transform:scaleX(0);transform-origin:left;z-index:150}
 
-    /* Fullscreen radial menu */
-    .menu-overlay {
-      clip-path: circle(0px at calc(100% - 64px) 36px);
-      visibility: hidden; pointer-events: none;
-      transition: clip-path .75s cubic-bezier(.77, 0, .18, 1), visibility 0s .75s;
-    }
-    .mopen .menu-overlay {
-      clip-path: circle(160vmax at calc(100% - 64px) 36px);
-      visibility: visible; pointer-events: auto;
-      transition: clip-path .75s cubic-bezier(.77, 0, .18, 1), visibility 0s;
-    }
-    .menu-link {
-      opacity: 0; transform: translateY(36px);
-      transition: transform .65s cubic-bezier(.2,.8,.2,1), opacity .65s, color .2s, padding .25s;
-      transition-delay: calc(var(--i) * 40ms);
-    }
-    .mopen .menu-link {
-      opacity: 1; transform: none;
-      transition-delay: calc(var(--i) * 40ms + .2s);
-    }
+/* preloader */
+#pre{display:none}
+.js #pre{display:grid;position:fixed;inset:0;z-index:300;background:var(--bg);place-items:center;transition:transform .9s cubic-bezier(.77,0,.18,1)}
+#pre.off{transform:translateY(-100%)}
+.pre-in{text-align:center;width:min(360px,80vw)}
+.pre-n{font-family:var(--disp);font-weight:800;font-size:clamp(70px,16vw,130px);line-height:1;letter-spacing:-.04em}
+.pre-n small{font-size:.35em;color:var(--a)}
+.pre-t{font-family:var(--mono);font-size:12px;letter-spacing:.35em;color:var(--mut);margin:14px 0 20px}
+.pre-bar{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.pre-bar i{display:block;height:100%;background:var(--grad);transform:scaleX(0);transform-origin:left}
 
-    /* Kinetic hero letter wave */
-    .ch {
-      display: inline-block;
-      translate: 0 var(--wy, 0px);
-      scale: var(--ws, 1);
-      transition: translate .25s cubic-bezier(.2,.8,.2,1), scale .25s cubic-bezier(.2,.8,.2,1), color .2s;
-      cursor: default;
-    }
-    .js .ch { opacity: 0; }
-    .ready .ch {
-      animation: rise .95s cubic-bezier(.2,.9,.2,1) both;
-      animation-delay: calc(var(--i) * 55ms + .12s);
-    }
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(65%) rotate(6deg); }
-      to { opacity: 1; transform: none; }
-    }
-    .ln-outline { color: transparent; -webkit-text-stroke: 2px currentColor; }
-    .ln-outline .ch:hover { color: #FF2E54; -webkit-text-stroke-color: #FF2E54; }
-    .ln-solid .ch:hover { color: #00E5FF; }
+/* cursor ring (mouse only) */
+#ring,#dot{display:none;position:fixed;top:0;left:0;pointer-events:none;z-index:250;mix-blend-mode:difference}
+#ring{width:38px;height:38px;border:1.5px solid #fff;border-radius:50%;margin:-19px 0 0 -19px;transition:width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s}
+#ring.hov{width:68px;height:68px;margin:-34px 0 0 -34px;background:rgba(255,255,255,.18)}
+#dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:#fff;border-radius:50%}
+@media (pointer:fine){#ring,#dot{display:block}}
 
-    /* Word mask reveal */
-    .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.14em; margin-bottom: -0.14em; }
-    .w > span { display: inline-block; transform: translateY(112%); transition: transform .85s cubic-bezier(.16, 1, .3, 1); }
-    [data-h].in .w > span { transform: none; }
+/* top bar */
+.top{position:fixed;top:0;left:0;right:0;z-index:120;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,4vw,40px);pointer-events:none}
+.top>*{pointer-events:auto}
+.top::before{content:"";position:absolute;left:0;right:0;top:0;height:92px;background:linear-gradient(var(--bg),transparent);opacity:.88;pointer-events:none;z-index:-1}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-family:var(--mono);font-size:13px;font-weight:600;transition:border-color .3s,background .3s}
+.pill:hover{border-color:var(--a)}
+.logo i{color:var(--a);font-style:normal}
+.tr{display:flex;gap:10px}
+.mbtn .bars{display:grid;gap:4px}
+.mbtn .bars b{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .4s var(--ease)}
+.mopen .mbtn .bars b:first-child{transform:translateY(3px) rotate(45deg)}
+.mopen .mbtn .bars b:last-child{transform:translateY(-3px) rotate(-45deg)}
 
-    /* Scroll reveal */
-    .js [data-r] {
-      opacity: 0; transform: translateY(28px);
-      transition: opacity .75s cubic-bezier(.16, 1, .3, 1), transform .75s cubic-bezier(.16, 1, .3, 1);
-      transition-delay: var(--d, 0ms);
-    }
-    .js [data-r="l"] { transform: translateX(-40px); }
-    .js [data-r="r"] { transform: translateX(40px); }
-    .js [data-r].in { opacity: 1; transform: none; }
+/* fullscreen menu */
+.menu{position:fixed;inset:0;z-index:110;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:100px clamp(22px,7vw,110px) 40px;
+  clip-path:circle(0px at calc(100% - 70px) 36px);visibility:hidden;pointer-events:none;transition:clip-path .8s cubic-bezier(.77,0,.18,1),visibility 0s .8s}
+.mopen .menu{clip-path:circle(160vmax at calc(100% - 70px) 36px);visibility:visible;pointer-events:auto;transition:clip-path .8s cubic-bezier(.77,0,.18,1),visibility 0s}
+.menu ul{list-style:none;display:grid;gap:2px}
+.menu li a{display:flex;align-items:baseline;gap:18px;font-family:var(--disp);font-weight:800;font-size:clamp(30px,6.4vw,66px);line-height:1.12;letter-spacing:-.03em;opacity:0;transform:translateY(40px);transition:transform .7s var(--ease),opacity .7s,color .25s,padding .3s;transition-delay:calc(var(--i)*45ms)}
+.menu li a small{font-family:var(--mono);font-size:12px;color:var(--a);font-weight:400;letter-spacing:.05em}
+.mopen .menu li a{opacity:1;transform:none;transition-delay:calc(var(--i)*45ms + .25s)}
+.menu li a:hover{color:var(--a);padding-left:14px}
+.menu-f{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 26px;font-family:var(--mono);font-size:13px;color:var(--mut)}
+.menu-f a:hover{color:var(--a)}
 
-    /* Marquee */
-    .mq-t {
-      display: flex; flex-shrink: 0; align-items: center; gap: 32px; padding-right: 32px;
-      animation: mq 32s linear infinite; white-space: nowrap;
-    }
-    .mq.rev .mq-t { animation-direction: reverse; animation-duration: 40s; }
-    .band:hover .mq-t { animation-play-state: paused; }
-    @keyframes mq { to { transform: translateX(-100%); } }
+/* section rail */
+.rail{position:fixed;right:clamp(10px,1.6vw,22px);top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:14px}
+.rail a{position:relative;display:block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--dim);transition:.3s}
+.rail a.on{background:var(--a);border-color:var(--a);transform:scale(1.4)}
+.rail a span{position:absolute;right:22px;top:50%;transform:translateY(-50%) translateX(8px);opacity:0;pointer-events:none;white-space:nowrap;font-family:var(--mono);font-size:11px;padding:3px 9px;border-radius:6px;background:var(--card);border:1px solid var(--line);transition:.25s}
+.rail a:hover span{opacity:1;transform:translateY(-50%)}
 
-    /* Conic spinning border */
-    .conic-ring {
-      background: conic-gradient(from var(--ang), transparent 0 60%, #FF2E54, #00E5FF, transparent 100%);
-      animation: ang 5.5s linear infinite;
-    }
-    @keyframes ang { to { --ang: 360deg; } }
+/* sections */
+.sec{position:relative;padding:clamp(90px,13vw,170px) clamp(18px,6vw,90px)}
+.sec::before{content:attr(data-no);position:absolute;right:2vw;top:30px;font-family:var(--disp);font-weight:800;font-size:clamp(130px,26vw,380px);line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--line);pointer-events:none;transform:translateY(var(--ps,0px));z-index:0}
+.wrap{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.sh{margin-bottom:clamp(40px,6vw,80px)}
+.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:13px;color:var(--a);letter-spacing:.08em;margin-bottom:16px}
+.eyebrow::after{content:"";height:1px;width:64px;background:var(--a);opacity:.6}
+.big{font-family:var(--disp);font-weight:800;font-size:clamp(33px,8.4vw,112px);line-height:1;letter-spacing:-.035em}
+.sub{color:var(--mut);margin-top:18px;max-width:560px;font-size:18px}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* heading word-mask reveal */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.06em .02em .22em;margin-bottom:-.22em}
+.w>span{display:inline-block;transform:translateY(112%);transition:transform 1s var(--ease)}
+[data-h].in .w>span{transform:none}
+/* generic reveal */
+.js [data-r]{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease);transition-delay:var(--d,0ms)}
+.js [data-r="l"]{transform:translateX(-50px)}
+.js [data-r="r"]{transform:translateX(50px)}
+.js [data-r].in{opacity:1;transform:none;filter:none}
 
-    /* Orbital spin */
-    .orbit-spin { animation: spin 18s linear infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
+/* cards */
+.card{position:relative;overflow:hidden;background:color-mix(in srgb,var(--card) 86%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:20px;padding:28px;transition:border-color .3s}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(var(--a-rgb),.15),transparent 60%)}
+.card:hover{border-color:color-mix(in srgb,var(--a) 65%,transparent)}
+.card:hover::before{opacity:1}
+.tilt{transition:transform .2s ease-out;transform-style:preserve-3d;will-change:transform}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:15px;transition:background .3s,color .3s,border-color .3s,box-shadow .3s}
+.btn:hover{border-color:var(--a);color:var(--a)}
+.btn.p{background:var(--a);border-color:var(--a);color:#fff}
+.btn.p:hover{background:var(--b);border-color:var(--b);color:#1a1300;box-shadow:0 12px 40px rgba(var(--a-rgb),.35)}
+.mag{transition:translate .35s var(--ease),background .3s,color .3s,border-color .3s,box-shadow .3s}
 
-    /* Accordion grid transition */
-    .pbody { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s cubic-bezier(.2,.8,.2,1); }
-    .prow.open .pbody { grid-template-rows: 1fr; }
-    .pbi { overflow: hidden; min-height: 0; }
-    .prow.open .parrow { transform: rotate(45deg); background-color: #FF2E54; border-color: #FF2E54; color: #09090B; }
-    .prow.flash { animation: flash 1.6s; }
-    @keyframes flash { 0%, 55% { box-shadow: inset 0 0 0 2px #00E5FF; } 100% { box-shadow: inset 0 0 0 2px transparent; } }
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px clamp(18px,6vw,90px) 100px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.34;pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
+.b1{width:46vw;height:46vw;left:-10vw;top:-12vw;background:var(--a)}
+.b2{width:38vw;height:38vw;right:-8vw;bottom:-10vw;background:var(--c);opacity:.22;animation-delay:-6s}
+[data-theme="light"] .blob{opacity:.2}
+@keyframes drift{to{transform:translate(6vw,4vw) scale(1.15)}}
+.hero-in{position:relative;z-index:1;width:100%;max-width:1280px;margin:0 auto}
+.js .hr{opacity:0;transform:translateY(26px)}
+.ready .hr{opacity:1;transform:none;transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0)*1ms + 700ms)}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--card) 70%,transparent);font-family:var(--mono);font-size:12.5px;color:var(--mut)}
+.dot{width:8px;height:8px;border-radius:50%;background:#34e39a;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,227,154,.6)}70%,100%{box-shadow:0 0 0 10px rgba(52,227,154,0)}}
+.hi{font-family:var(--mono);font-size:clamp(15px,2vw,20px);color:var(--a);margin:28px 0 6px}
+.name{font-family:var(--disp);font-weight:800;line-height:.9;letter-spacing:-.04em;font-size:clamp(40px,10vw,170px)}
+.name .ln{display:block;width:max-content;white-space:nowrap}
+.ch{display:inline-block;translate:0 var(--wy,0px);scale:var(--ws,1);transition:translate .28s var(--ease),scale .28s var(--ease),color .3s,-webkit-text-stroke-color .3s;cursor:default}
+.js .ch{opacity:0}
+.ready .ch{animation:rise 1.1s cubic-bezier(.2,.9,.2,1) both;animation-delay:calc(var(--i)*65ms + .15s)}
+@keyframes rise{from{opacity:0;transform:translateY(70%) rotate(7deg)}to{opacity:1;transform:none}}
+.ln.out{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.ln.out .ch:hover{color:var(--a);-webkit-text-stroke-color:var(--a)}
+.ln:not(.out) .ch:hover{color:var(--a)}
+.roles{font-family:var(--mono);font-size:clamp(14px,2.2vw,22px);color:var(--mut);margin-top:30px;min-height:1.6em}
+.roles b{color:var(--ink);font-weight:600}
+.hero-row{display:flex;flex-wrap:wrap;gap:26px 50px;align-items:center;justify-content:space-between;margin-top:22px}
+.desc{max-width:560px;color:var(--mut);font-size:clamp(16px,1.6vw,19px)}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.orbit{position:absolute;z-index:2;right:clamp(24px,8vw,130px);top:34%;width:clamp(92px,11vw,150px);aspect-ratio:1}
+.orbit svg{width:100%;height:100%;animation:spin 20s linear infinite}
+.orbit text{font-family:var(--mono);font-size:10.5px;letter-spacing:0;fill:var(--ink)}
+.orbit a{position:absolute;inset:0;display:grid;place-items:center;font-size:22px;color:var(--a)}
+@keyframes spin{to{transform:rotate(360deg)}}
 
-    /* Academic ring stroke */
-    .fgc {
-      stroke-dasharray: 377; stroke-dashoffset: 377;
-      transition: stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1) .15s;
-    }
-    .rg.in .fgc { stroke-dashoffset: calc(377 - 377 * var(--pct) / 100); }
+/* marquee band */
+.band{position:relative;z-index:1;overflow:hidden;padding:34px 0;border-block:1px solid var(--line);background:color-mix(in srgb,var(--bg2) 70%,transparent)}
+.mq{display:flex;overflow:hidden;user-select:none}
+.mq+.mq{margin-top:10px}
+.mq-t{display:flex;flex-shrink:0;align-items:center;gap:34px;padding-right:34px;animation:mq 34s linear infinite;font-family:var(--disp);font-weight:800;font-size:clamp(34px,6vw,78px);letter-spacing:-.03em;text-transform:uppercase;white-space:nowrap}
+.mq.rev .mq-t{animation-direction:reverse;animation-duration:42s;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.mq-t span::after{content:"✦";color:var(--a);-webkit-text-stroke:0;margin-left:34px;font-size:.45em;vertical-align:middle}
+.band:hover .mq-t{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-100%)}}
 
-    /* Card pointer spotlight */
-    .bento-spot { position: relative; overflow: hidden; }
-    .bento-spot::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
-      background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 0%), rgba(255, 46, 84, 0.14), transparent 62%);
-    }
-    .bento-spot:hover::before { opacity: 1; }
+/* about */
+.ab{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(26px,4.5vw,64px);align-items:start}
+.ab h3{font-family:var(--disp);font-size:clamp(26px,3.6vw,42px);line-height:1.1;letter-spacing:-.02em;margin-bottom:22px}
+.ab p{color:var(--mut);margin-bottom:16px;font-size:17.5px}
+.term{margin-top:30px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:color-mix(in srgb,var(--bg2) 88%,transparent)}
+.term-h{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line)}
+.term-h i{width:11px;height:11px;border-radius:50%;background:#ff5f56}.term-h i:nth-child(2){background:#ffbd2e}.term-h i:nth-child(3){background:#27c93f}
+.term-h span{margin-left:8px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+.term-b{padding:18px 20px;font-family:var(--mono);font-size:13.5px;line-height:2;color:var(--mut)}
+.term-b .s{color:var(--a)}.term-b .v{color:var(--c)}
+.term-b .cur{display:inline-block;width:8px;height:1em;background:var(--a);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.idc{position:relative;padding:26px;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--card) 94%,transparent),color-mix(in srgb,var(--bg2) 94%,transparent))}
+.idc::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(var(--a-rgb),.2) 45%,rgba(var(--c-rgb),.16) 55%,transparent 70%);background-size:260% 260%;background-position:var(--sx,0%) 50%}
+.idh{display:flex;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px dashed var(--line)}
+.av{width:56px;height:56px;border-radius:16px;background:var(--grad);display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:22px;color:#1a0d00}
+.idh small{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--mut)}
+.idh b{font-family:var(--disp);font-size:20px}
+.irow{padding:15px 0;border-bottom:1px solid var(--line)}
+.irow:last-child{border:0;padding-bottom:0}
+.irow small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim)}
+.irow strong{font-weight:500;font-size:17px}
+.sub2{margin:clamp(46px,7vw,84px) 0 20px}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ig .card{height:100%}
+.ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:26px;margin-bottom:18px;background:rgba(var(--a-rgb),.13);border:1px solid rgba(var(--a-rgb),.3)}
+.ig h3,.sk h3,.lc h3,.edc h3,.goal h3{font-family:var(--disp);font-size:21px;line-height:1.2;letter-spacing:-.01em;margin-bottom:8px}
+.ig p,.lc p,.edc p,.goal p{color:var(--mut);font-size:15px}
 
-    /* Holographic ID sheen */
-    .holo::after {
-      content: ""; position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(115deg, transparent 28%, rgba(255, 46, 84, 0.16) 45%, rgba(0, 229, 255, 0.14) 55%, transparent 72%);
-      background-size: 250% 250%; background-position: var(--sx, 0%) 50%;
-    }
+/* skills */
+.skg{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.sk h3{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--a);letter-spacing:.06em;text-transform:uppercase;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-family:var(--mono);font-size:14px;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.chip:hover{border-color:var(--c);color:var(--c);transform:translateY(-3px)}
+.chip.on{background:var(--a);border-color:var(--a);color:#fff;transform:none}
+.skout{margin-top:16px;min-height:130px}
+.skout h3{font-family:var(--disp);font-size:26px;margin-bottom:6px}
+.skout p{color:var(--mut)}
+.pl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pp{padding:7px 14px;border-radius:999px;border:1px solid var(--b);color:var(--b);font-size:12.5px;font-family:var(--mono);transition:.2s}
+.pp:hover{background:var(--b);color:#1a1300}
+.hintc{font-family:var(--mono);font-size:13px;color:var(--dim)}
 
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: .001ms !important; animation-iteration-count: 1 !important;
-        transition-duration: .001ms !important; scroll-behavior: auto !important;
-      }
-      .mq-t { animation: none !important; }
-      .js [data-r], .js .ch { opacity: 1; transform: none; }
-      .w > span { transform: none; }
-    }
-  </style>
+/* learning */
+.lg{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.lc{position:relative;border-radius:22px;padding:2px;background:var(--line);height:100%}
+.lc.spin{background:conic-gradient(from var(--ang),transparent 0 62%,var(--a),var(--b),transparent 100%);animation:ang 6s linear infinite}
+@keyframes ang{to{--ang:360deg}}
+.lc>div{height:100%;border-radius:20px;padding:30px;background:color-mix(in srgb,var(--card) 96%,var(--bg))}
+.lc .n{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;color:var(--a);margin-bottom:16px;letter-spacing:.12em}
+.lc .n::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a);animation:pulse2 1.8s infinite}
+@keyframes pulse2{0%{box-shadow:0 0 0 0 rgba(var(--a-rgb),.6)}70%,100%{box-shadow:0 0 0 10px rgba(var(--a-rgb),0)}}
+
+/* projects */
+.pctl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+#psearch{flex:1 1 280px;padding:15px 20px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 80%,transparent);outline:none;transition:border-color .25s}
+#psearch:focus{border-color:var(--a)}
+.pf{display:flex;flex-wrap:wrap;gap:8px}
+.fb{padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-family:var(--mono);font-size:13px;color:var(--mut);transition:.25s}
+.fb:hover{color:var(--ink);border-color:var(--dim)}
+.fb.on{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:600}
+.pcount{font-family:var(--mono);font-size:12.5px;color:var(--dim);margin:18px 0 10px}
+.plist{border-top:1px solid var(--line)}
+.prow{position:relative;border-bottom:1px solid var(--line);overflow:hidden}
+.prow[hidden]{display:none}
+.prow::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--a-rgb),.14),transparent 75%);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.prow:hover::before,.prow.open::before{transform:scaleX(1)}
+.prow.flash{animation:flash 1.8s}
+@keyframes flash{0%,55%{box-shadow:inset 0 0 0 2px var(--b)}100%{box-shadow:inset 0 0 0 2px transparent}}
+.phead{position:relative;display:grid;grid-template-columns:70px 1fr auto 44px;align-items:center;gap:16px;width:100%;padding:28px 6px;text-align:left}
+.pnum{font-family:var(--mono);font-size:13px;color:var(--a)}
+.ptitle{font-family:var(--disp);font-weight:700;font-size:clamp(18px,2.9vw,36px);line-height:1.1;letter-spacing:-.02em;transition:transform .5s var(--ease)}
+.prow:hover .ptitle,.prow.open .ptitle{transform:translateX(10px)}
+.ptags{display:flex;gap:6px}
+.ptags i{font-style:normal;font-family:var(--mono);font-size:11px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mut)}
+.parrow{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:22px;line-height:1;transition:transform .5s var(--ease),background .3s,border-color .3s,color .3s}
+.prow.open .parrow{transform:rotate(45deg);background:var(--a);border-color:var(--a);color:#fff}
+.pbody{position:relative;display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.prow.open .pbody{grid-template-rows:1fr}
+.pbi{overflow:hidden;min-height:0;visibility:hidden;transition:visibility 0s .6s}
+.prow.open .pbi{visibility:visible;transition-delay:0s}
+.pb{padding:0 6px 32px 86px;max-width:920px}
+.pb p{color:var(--mut);font-size:17px}
+.ptech{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.ptech span{font-family:var(--mono);font-size:12px;padding:5px 12px;border-radius:8px;background:var(--bg);border:1px solid var(--line);color:var(--c)}
+.pact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.plink{font-weight:700;color:var(--a);font-size:15px}
+.plink:hover{text-decoration:underline}
+.clone{font-family:var(--mono);font-size:12px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--mut);transition:.2s}
+.clone:hover{color:var(--c);border-color:var(--c)}
+.empty{padding:40px 6px;color:var(--mut);font-family:var(--mono)}
+
+/* journey */
+.jr{position:relative}
+.jline{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:var(--line)}
+.jfill{position:absolute;inset:0;background:linear-gradient(var(--a),var(--b));transform:scaleY(0);transform-origin:top;border-radius:2px}
+.jitem{position:relative;width:50%;padding:0 54px 56px 0}
+.jitem:last-child{padding-bottom:0}
+.jitem:nth-child(even){margin-left:50%;padding:0 0 56px 54px}
+.jitem:nth-child(even):last-child{padding-bottom:0}
+.jdot{position:absolute;top:30px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--dim);transition:.4s}
+.jitem:nth-child(odd) .jdot{right:-10px}
+.jitem:nth-child(even) .jdot{left:-10px}
+.jdot.on{border-color:var(--a);background:var(--a);box-shadow:0 0 0 8px rgba(var(--a-rgb),.2)}
+.jc .tg{font-family:var(--mono);font-size:12px;color:var(--a);letter-spacing:.1em;margin-bottom:10px}
+.jc h3{font-family:var(--disp);font-size:28px;line-height:1.1;margin-bottom:10px;letter-spacing:-.02em}
+.jc p{color:var(--mut);font-size:15.5px}
+.jitem:nth-child(odd) .jc{text-align:right}
+
+/* academics */
+.rgs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rg{text-align:center;padding:36px 20px 30px}
+.rgw{position:relative;width:min(190px,60%);aspect-ratio:1;margin:0 auto 20px}
+.rgw svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.rgw circle{fill:none;stroke-width:9;stroke-linecap:round}
+.rgw .bgc{stroke:var(--line)}
+.rgw .fgc{stroke:url(#gr);stroke-dasharray:377;stroke-dashoffset:377;transition:stroke-dashoffset 1.8s var(--ease) .2s}
+.in .rgw .fgc,.rg.in .fgc{stroke-dashoffset:calc(377 - 377 * var(--pct) / 100)}
+.rgn{position:absolute;inset:0;display:grid;place-items:center;align-content:center;font-family:var(--disp);font-weight:800;font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;line-height:1}
+.rgn small{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--a);margin-top:4px;letter-spacing:0}
+.rg h3{font-family:var(--disp);font-size:22px}
+.rg p{font-family:var(--mono);font-size:13px;color:var(--mut)}
+.eg{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.edc{position:relative}
+.edc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+.edc .yr{font-family:var(--mono);color:var(--a);font-size:13px;letter-spacing:.1em;margin-bottom:12px}
+
+/* goals */
+.gg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.goal{height:100%}
+.goal .num{font-family:var(--disp);font-weight:800;font-size:clamp(64px,8vw,104px);line-height:1;letter-spacing:-.05em;margin-bottom:14px;transition:transform .5s var(--ease)}
+.goal:hover .num{transform:translateX(8px) scale(1.04)}
+
+/* contact */
+.cbig{font-family:var(--disp);font-weight:800;font-size:clamp(38px,11vw,158px);line-height:.95;letter-spacing:-.045em}
+.cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,4vw,56px);margin-top:clamp(36px,5vw,64px);align-items:start}
+.cg .lead{color:var(--mut);font-size:19px;max-width:480px}
+.soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.mail{display:inline-block;margin-top:28px;font-family:var(--mono);font-size:clamp(14px,1.8vw,17px);color:var(--a);word-break:break-all}
+.mail:hover{text-decoration:underline}
+.copy{display:inline-flex;margin:14px 0 0;font-family:var(--mono);font-size:13px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--mut);transition:.2s}
+.copy:hover{color:var(--c);border-color:var(--c)}
+.cf{display:flex;flex-direction:column;gap:14px;padding:clamp(22px,3vw,36px);scroll-margin-top:110px}
+.cf h3{font-family:var(--disp);font-size:28px;letter-spacing:-.02em}
+.fld{position:relative}
+.fld input,.fld textarea{width:100%;padding:24px 18px 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);outline:none;resize:vertical;transition:border-color .25s}
+.fld textarea{min-height:140px}
+.fld label{position:absolute;left:18px;top:17px;font-size:15px;color:var(--dim);pointer-events:none;transition:.2s var(--ease);transform-origin:left}
+.fld input:focus,.fld textarea:focus{border-color:var(--a)}
+.fld input:focus+label,.fld input:not(:placeholder-shown)+label,.fld textarea:focus+label,.fld textarea:not(:placeholder-shown)+label{top:7px;font-size:11px;color:var(--a);font-family:var(--mono);letter-spacing:.08em}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+#csend{justify-content:center;border:0;cursor:pointer}
+#csend:disabled{opacity:.7;cursor:progress}
+#csend .sp{display:none;width:16px;height:16px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+#csend.load .sp{display:inline-block}
+.st{min-height:22px;font-size:14px;color:var(--mut)}
+.st.ok{color:#34e39a;font-weight:600}
+.st.bad{color:#ff6b6b}
+.st a{color:var(--b);text-decoration:underline;cursor:pointer}
+
+/* footer */
+footer{padding:34px clamp(18px,6vw,90px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;align-items:center;color:var(--dim);font-size:14px;background:color-mix(in srgb,var(--bg) 80%,transparent)}
+footer span{color:var(--a);font-weight:600}
+footer a{font-family:var(--mono);font-size:13px}
+footer a:hover{color:var(--a)}
+#up{position:fixed;right:clamp(14px,2vw,26px);bottom:clamp(14px,2vw,26px);width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(10px);font-size:20px;color:var(--a);opacity:0;pointer-events:none;transform:translateY(14px);transition:.35s var(--ease);z-index:100}
+#up.show{opacity:1;pointer-events:auto;transform:none}
+#up:hover{border-color:var(--a)}
+#toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);padding:11px 22px;border-radius:999px;background:var(--card);border:1px solid var(--a);font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:260}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media(max-width:1000px){.rail{display:none}.ig{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+  .js [data-r="l"],.js [data-r="r"]{transform:translateY(34px)}
+  .ab,.cg{grid-template-columns:1fr}
+  .skg,.lg,.eg{grid-template-columns:1fr}
+  .gg,.rgs{grid-template-columns:1fr}
+  .rgw{width:min(170px,55%)}
+  .jline{left:14px}
+  .jitem,.jitem:nth-child(even){width:100%;margin-left:0;padding:0 0 40px 48px}
+  .jitem:nth-child(odd) .jdot,.jitem:nth-child(even) .jdot{left:5px;right:auto}
+  .jitem:nth-child(odd) .jc{text-align:left}
+  .orbit{display:none}
+}
+@media(max-width:700px){
+  .phead{grid-template-columns:44px 1fr 40px;padding:22px 2px}
+  .ptags{display:none}
+  .pb{padding:0 2px 28px 60px}
+  .ig{grid-template-columns:1fr}
+  .logo{font-size:12.5px;padding:9px 13px}
+  .pill{padding:9px 14px}
+  .sec::before{top:16px}
+  .ln.out{-webkit-text-stroke-width:1.5px}
+}
+@media(max-width:420px){.pb{padding-left:2px}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .mq-t{animation:none!important}
+  .js [data-r],.js .hr,.js .ch{opacity:1;transform:none;filter:none}
+  .w>span{transform:none}
+}
+</style>
 </head>
-<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body text-body-md antialiased selection:bg-brand-crimson selection:text-brand-void overflow-x-hidden">
+<body>
 
-  <!-- PRELOADER -->
-  <div id="pre" class="bg-light-surface dark:bg-dark-surface" aria-hidden="true">
-    <div class="w-80 max-w-[85vw] text-center">
-      <div class="font-display text-display-xl font-extrabold tracking-tight text-light-on-surface dark:text-dark-on-surface">
-        <span id="pn">0</span><span class="text-brand-crimson text-headline-lg">%</span>
-      </div>
-      <div class="font-label text-label-sm tracking-widest text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-sm mb-gutter-md">
-        PRANJAL GUPTA // INITIALIZING
-      </div>
-      <div class="h-1.5 w-full bg-light-surface-container-high dark:bg-dark-surface-container-high rounded-full overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant">
-        <i id="pb" class="block h-full bg-brand-crimson origin-left scale-x-0"></i>
+<div id="pre" aria-hidden="true"><div class="pre-in"><div class="pre-n"><span id="pn">0</span><small>%</small></div><div class="pre-t">PRANJAL GUPTA</div><div class="pre-bar"><i id="pb"></i></div></div></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="prog"></div>
+<div id="ring"></div><div id="dot"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--b)"/></linearGradient></defs></svg>
+
+<!-- TOP BAR -->
+<header class="top">
+  <a href="#home" class="pill logo" data-nav>&lt;PRANJAL<i>/</i>&gt;</a>
+  <div class="tr">
+    <button class="pill" id="themeBtn" aria-label="Toggle light and dark theme"><span id="themeIco">☾</span></button>
+    <button class="pill mbtn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span id="menuTxt">Menu</span><span class="bars"><b></b><b></b></span></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Main menu">
+  <ul id="menuList"></ul>
+  <div class="menu-f">
+    <a href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/pranjal-gupta-3b879142b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    <a href="https://www.instagram.com/_pranshu__gupta_" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    <a href="mailto:cool.vishalgupta333@gmail.com">cool.vishalgupta333@gmail.com</a>
+  </div>
+</nav>
+
+<nav class="rail" id="rail" aria-label="Section dots"></nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="hero-in">
+    <div class="hr" style="--d:0"><div class="status"><span class="dot"></span>Available for learning &amp; building</div></div>
+    <p class="hi hr" style="--d:80">Hi, I'm</p>
+    <h1 class="name" id="name" aria-label="Pranjal Gupta">
+      <span class="ln" aria-hidden="true">PRANJAL.</span>
+      <span class="ln out" aria-hidden="true">GUPTA</span>
+    </h1>
+    <p class="roles hr" style="--d:200" id="roles">Programmer • Developer • Tech Enthusiast</p>
+    <div class="hero-row">
+      <p class="desc hr" style="--d:300">I'm a computer science student interested in programming, software development, artificial intelligence and building useful things with technology.</p>
+      <div class="btns hr" style="--d:400">
+        <a class="btn p mag" href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="btn mag" href="#projects" data-nav>Explore My Work ↓</a>
+        <a class="btn mag" href="#cform" data-nav>Contact Me ↓</a>
       </div>
     </div>
   </div>
+  <div class="orbit hr" style="--d:500">
+    <svg viewBox="0 0 160 160" aria-hidden="true"><defs><path id="circ" d="M80,80 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text><textPath href="#circ" textLength="368" lengthAdjust="spacing">LEARN → BUILD → IMPROVE → LEARN → BUILD → IMPROVE → </textPath></text></svg>
+    <a href="#about" data-nav aria-label="Scroll down">↓</a>
+  </div>
+</section>
 
-  <!-- INTERACTIVE CANVAS + PROGRESS + CURSOR -->
-  <canvas id="bg" class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></canvas>
-  <div id="prog" class="fixed top-0 left-0 right-0 h-1 bg-brand-crimson origin-left scale-x-0 z-50"></div>
-  <div id="ring" aria-hidden="true"></div>
-  <div id="dot" aria-hidden="true"></div>
+<!-- skills marquee -->
+<div class="band" aria-hidden="true">
+  <div class="mq"><div class="mq-t"><span>Python</span><span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>JSON</span><span>PDF Processing</span><span>OOP</span><span>APIs</span></div></div>
+  <div class="mq rev"><div class="mq-t"><span>Learn</span><span>Build</span><span>Improve</span><span>Programming</span><span>Artificial Intelligence</span><span>Development</span><span>Games</span></div></div>
+</div>
 
-  <!-- SVG GRADIENT FOR ACADEMIC RINGS -->
-  <svg width="0" height="0" class="absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#FF2E54"></stop>
-        <stop offset="100%" stop-color="#00E5FF"></stop>
-      </linearGradient>
-    </defs>
-  </svg>
-
-  <!-- TOP BAR -->
-  <header class="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-gutter-md md:px-gutter-xl py-gutter-md pointer-events-none">
-    <a href="#home" data-nav class="pointer-events-auto inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-surface-container/90 dark:bg-dark-surface-container/90 border-2 border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:border-brand-crimson transition-colors duration-state-change">
-      <span>&lt;PRANJAL<span class="text-brand-crimson">/</span>&gt;</span>
-    </a>
-    <div class="pointer-events-auto flex items-center gap-gutter-sm">
-      <button id="themeBtn" type="button" aria-label="Toggle light and dark theme" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container/90 dark:bg-dark-surface-container/90 text-light-on-surface dark:text-dark-on-surface border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors duration-state-change">
-        <span id="themeIco" class="material-symbols-outlined text-title-md">light_mode</span>
-      </button>
-      <button id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-surface-container/90 dark:bg-dark-surface-container/90 text-light-on-surface dark:text-dark-on-surface border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-crimson font-label text-label-lg transition-colors duration-state-change">
-        <span id="menuTxt" data-design-text-token="label-lg">Menu</span>
-        <span class="material-symbols-outlined text-title-md" id="menuIco">menu</span>
-      </button>
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about" data-no="01">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// ABOUT_ME</div>
+      <h2 class="big" data-h>A little about <span class="g">me</span></h2>
+      <p class="sub" data-r>The person behind the code</p>
     </div>
-  </header>
-
-  <!-- FULLSCREEN MENU DRAWER -->
-  <nav id="menu" aria-label="Main menu" class="menu-overlay fixed inset-0 z-30 bg-light-surface dark:bg-dark-surface flex flex-col justify-center px-gutter-lg md:px-16 py-24">
-    <ul id="menuList" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm max-w-5xl mx-auto w-full"></ul>
-    <div class="max-w-5xl mx-auto w-full mt-gutter-xl pt-gutter-lg border-t-2 border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap gap-gutter-lg font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
-      <a href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer" class="hover:text-brand-crimson transition-colors">GitHub ↗</a>
-      <a href="https://www.linkedin.com/in/pranjal-gupta-3b879142b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="hover:text-brand-cyan transition-colors">LinkedIn ↗</a>
-      <a href="https://www.instagram.com/_pranshu__gupta_" target="_blank" rel="noopener noreferrer" class="hover:text-brand-crimson transition-colors">Instagram ↗</a>
-      <a href="mailto:cool.vishalgupta333@gmail.com" class="hover:text-brand-cyan transition-colors">cool.vishalgupta333@gmail.com</a>
-    </div>
-  </nav>
-
-  <!-- FLOATING BOTTOM KINETIC DOCK -->
-  <nav id="dock" aria-label="Quick section dock" class="hidden lg:flex fixed bottom-5 left-1/2 -translate-x-1/2 z-30 items-center gap-1 p-1.5 rounded-full bg-light-surface-container/95 dark:bg-dark-surface-container/95 border-2 border-light-outline-variant dark:border-dark-outline-variant shadow-[4px_4px_0px_0px_#FF2E54] backdrop-blur-md">
-    <a href="#home" data-dock="home" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">Home</a>
-    <a href="#about" data-dock="about" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">About</a>
-    <a href="#skills" data-dock="skills" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">Skills</a>
-    <a href="#projects" data-dock="projects" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">Works</a>
-    <a href="#journey" data-dock="journey" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">Journey</a>
-    <a href="#academics" data-dock="academics" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">Academics</a>
-    <a href="#contact" data-dock="contact" data-nav class="px-gutter-md py-1.5 rounded-full font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors">Contact</a>
-  </nav>
-
-  <!-- MAIN CONTENT -->
-  <main class="relative z-10 min-h-[1024px] overflow-x-clip" data-stitch-vh="min-h-[1024px]===min-h-screen">
-
-    <!-- ============ HERO (SPLIT ASYMMETRIC KINETIC BENTO) ============ -->
-    <section id="home" class="relative min-h-[1024px] flex items-center px-gutter-md md:px-gutter-xl pt-24 pb-20" data-stitch-vh="min-h-[1024px]===min-h-screen">
-      <div class="max-w-[1240px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-
-        <!-- Left: Kinetic Typography + Actions -->
-        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
-          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant">
-            <span class="w-2.5 h-2.5 rounded-full bg-brand-emerald animate-pulse"></span>
-            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Available for learning &amp; building</span>
-          </div>
-
-          <p class="font-label text-label-lg text-brand-crimson" data-design-text-token="label-lg">Hi, I&#39;m</p>
-
-          <h1 id="name" aria-label="Pranjal Gupta" class="font-display text-display-xl-mobile md:text-display-xl font-extrabold uppercase tracking-tight leading-none">
-            <span class="ln ln-solid block whitespace-nowrap" aria-hidden="true">PRANJAL.</span>
-            <span class="ln ln-outline block whitespace-nowrap text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">GUPTA</span>
-          </h1>
-
-          <p id="roles" class="font-label text-label-lg text-brand-cyan min-h-[1.6em]" data-design-text-token="label-lg">
-            Programmer • Developer • Tech Enthusiast
-          </p>
-
-          <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
-            I&#39;m a computer science student interested in programming, software development, artificial intelligence and building useful things with technology.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-            <!-- COMPONENT: button-primary -->
-            <a data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer" class="mag inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-brand-crimson text-brand-void font-label text-label-lg border-2 border-light-on-surface dark:border-dark-on-surface shadow-[4px_4px_0px_0px_#00E5FF] hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_0px_#00E5FF] transition-transform duration-state-change ease-state-change">
-              <span data-design-text-token="label-lg">GitHub ↗</span>
-            </a>
-
-            <!-- COMPONENT: button-secondary -->
-            <a data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="#projects" data-nav class="mag inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform duration-state-change">
-              <span data-design-text-token="label-lg">Explore My Work ↓</span>
-            </a>
-
-            <a href="#cform" data-nav class="mag inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-label text-label-lg border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-crimson hover:text-brand-crimson transition-colors duration-state-change">
-              <span data-design-text-token="label-lg">Contact Me ↓</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Right: 3D Tilt Live Terminal + Orbital Ring -->
-        <div class="lg:col-span-5 relative flex flex-col gap-gutter-md">
-          <!-- Orbital scroll badge -->
-          <div class="hidden xl:flex absolute -top-12 -right-6 w-32 h-32 items-center justify-center z-20 pointer-events-auto">
-            <svg viewBox="0 0 160 160" class="w-full h-full orbit-spin fill-light-on-surface dark:fill-dark-on-surface" aria-hidden="true">
-              <defs><path id="circ" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"></path></defs>
-              <text class="font-label text-[10.5px] uppercase tracking-widest">
-                <textPath href="#circ" textLength="355" lengthAdjust="spacing">LEARN → BUILD → IMPROVE → LEARN → BUILD → IMPROVE → </textPath>
-              </text>
-            </svg>
-            <a href="#about" data-nav aria-label="Scroll down" class="absolute inset-0 grid place-items-center text-brand-crimson hover:text-brand-cyan transition-colors">
-              <span class="material-symbols-outlined text-headline-md">arrow_downward</span>
-            </a>
-          </div>
-
-          <!-- 3D Tilt Terminal Card -->
-          <div data-tilt class="holo relative rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant shadow-[6px_6px_0px_0px_#FF2E54] overflow-hidden transition-transform duration-card-snap ease-out">
-            <div class="flex items-center justify-between px-gutter-md py-gutter-sm border-b-2 border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-high dark:bg-dark-surface-container-high">
-              <div class="flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-brand-crimson"></span>
-                <span class="w-3 h-3 rounded-full bg-brand-cyan"></span>
-                <span class="w-3 h-3 rounded-full bg-brand-emerald"></span>
-              </div>
-              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">pranjal@portfolio: ~</span>
-            </div>
-            <div class="p-gutter-lg font-label text-label-lg space-y-gutter-sm leading-relaxed">
-              <div><span class="text-brand-crimson">$</span> whoami</div>
-              <div class="text-light-on-surface dark:text-dark-on-surface font-bold">Pranjal Gupta · CS Student</div>
-              <div class="pt-gutter-xs"><span class="text-brand-crimson">$</span> current_focus</div>
-              <div class="text-brand-cyan">Programming / C++ / Python / AI / Development</div>
-              <div class="pt-gutter-xs"><span class="text-brand-crimson">$</span> status</div>
-              <div class="flex items-center gap-2 text-light-on-surface-variant dark:text-dark-on-surface-variant">
-                <span>Learning → Building → Improving</span>
-                <span class="inline-block w-2.5 h-5 bg-brand-crimson animate-pulse"></span>
-              </div>
-              <div class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-gutter-sm text-center">
-                <div class="p-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
-                  <div class="font-headline text-headline-md text-brand-crimson tabular-nums">15</div>
-                  <div class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Projects</div>
-                </div>
-                <div class="p-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
-                  <div class="font-headline text-headline-md text-brand-cyan tabular-nums">94.4%</div>
-                  <div class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Class 10</div>
-                </div>
-                <div class="p-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
-                  <div class="font-headline text-headline-md text-brand-emerald tabular-nums">90%</div>
-                  <div class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Class 12</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ============ MARQUEE BAND ============ -->
-    <div class="band border-y-2 border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-gutter-lg overflow-hidden select-none" aria-hidden="true">
-      <div class="mq flex overflow-hidden">
-        <div class="mq-t font-display text-headline-lg md:text-display-lg font-extrabold uppercase tracking-tight">
-          <span>Python</span><span class="text-brand-crimson">✦</span>
-          <span>C++</span><span class="text-brand-cyan">✦</span>
-          <span>HTML</span><span class="text-brand-crimson">✦</span>
-          <span>CSS</span><span class="text-brand-cyan">✦</span>
-          <span>JavaScript</span><span class="text-brand-crimson">✦</span>
-          <span>Git</span><span class="text-brand-cyan">✦</span>
-          <span>GitHub</span><span class="text-brand-crimson">✦</span>
-          <span>VS Code</span><span class="text-brand-cyan">✦</span>
-          <span>JSON</span><span class="text-brand-crimson">✦</span>
-          <span>PDF Processing</span><span class="text-brand-cyan">✦</span>
-          <span>OOP</span><span class="text-brand-crimson">✦</span>
-          <span>APIs</span><span class="text-brand-cyan">✦</span>
-        </div>
-        <div class="mq-t font-display text-headline-lg md:text-display-lg font-extrabold uppercase tracking-tight">
-          <span>Python</span><span class="text-brand-crimson">✦</span>
-          <span>C++</span><span class="text-brand-cyan">✦</span>
-          <span>HTML</span><span class="text-brand-crimson">✦</span>
-          <span>CSS</span><span class="text-brand-cyan">✦</span>
-          <span>JavaScript</span><span class="text-brand-crimson">✦</span>
-          <span>Git</span><span class="text-brand-cyan">✦</span>
-          <span>GitHub</span><span class="text-brand-crimson">✦</span>
-          <span>VS Code</span><span class="text-brand-cyan">✦</span>
-          <span>JSON</span><span class="text-brand-crimson">✦</span>
-          <span>PDF Processing</span><span class="text-brand-cyan">✦</span>
-          <span>OOP</span><span class="text-brand-crimson">✦</span>
-          <span>APIs</span><span class="text-brand-cyan">✦</span>
+    <div class="ab">
+      <div>
+        <h3 data-r>Hello, I'm <span class="g">Pranjal Gupta.</span></h3>
+        <p data-r>I'm a Computer Science student with a strong interest in programming and technology.</p>
+        <p data-r>I started my programming journey with Python and have worked on different projects to understand programming, object-oriented programming, file handling, JSON persistence and application development.</p>
+        <p data-r>I'm currently expanding my knowledge with C++, Data Structures and Algorithms, web development and Artificial Intelligence.</p>
+        <p data-r>I enjoy learning by actually building things rather than only studying concepts. My goal is to continuously improve my programming skills and eventually build larger and more useful software.</p>
+        <div class="term" data-r>
+          <div class="term-h"><i></i><i></i><i></i><span>pranjal@portfolio: ~</span></div>
+          <div class="term-b"><div><span class="s">$</span> whoami</div><div>Pranjal Gupta</div><div><span class="s">$</span> current_focus</div><div><span class="v">Programming / C++ / Python / AI / Development</span></div><div><span class="s">$</span> status</div><div>Learning → Building → Improving <span class="cur"></span></div></div>
         </div>
       </div>
-      <div class="mq rev flex overflow-hidden mt-gutter-sm">
-        <div class="mq-t font-display text-headline-lg md:text-display-lg font-extrabold uppercase tracking-tight text-light-on-surface-variant dark:text-dark-on-surface-variant">
-          <span>Learn</span><span class="text-brand-cyan">✦</span>
-          <span>Build</span><span class="text-brand-crimson">✦</span>
-          <span>Improve</span><span class="text-brand-cyan">✦</span>
-          <span>Programming</span><span class="text-brand-crimson">✦</span>
-          <span>Artificial Intelligence</span><span class="text-brand-cyan">✦</span>
-          <span>Development</span><span class="text-brand-crimson">✦</span>
-          <span>Games</span><span class="text-brand-cyan">✦</span>
-        </div>
-        <div class="mq-t font-display text-headline-lg md:text-display-lg font-extrabold uppercase tracking-tight text-light-on-surface-variant dark:text-dark-on-surface-variant">
-          <span>Learn</span><span class="text-brand-cyan">✦</span>
-          <span>Build</span><span class="text-brand-crimson">✦</span>
-          <span>Improve</span><span class="text-brand-cyan">✦</span>
-          <span>Programming</span><span class="text-brand-crimson">✦</span>
-          <span>Artificial Intelligence</span><span class="text-brand-cyan">✦</span>
-          <span>Development</span><span class="text-brand-crimson">✦</span>
-          <span>Games</span><span class="text-brand-cyan">✦</span>
+      <div data-r="r">
+        <div class="idc tilt" data-tilt>
+          <div class="idh"><div class="av">PG</div><div><small><span class="dot"></span>DEVELOPER ID</small><b>Pranjal Gupta</b></div></div>
+          <div class="irow"><small>NAME</small><strong>Pranjal Gupta</strong></div>
+          <div class="irow"><small>FIELD</small><strong>Computer Science</strong></div>
+          <div class="irow"><small>PRIMARY INTEREST</small><strong>Programming &amp; Technology</strong></div>
+          <div class="irow"><small>CURRENT LANGUAGES</small><strong>Python • C++</strong></div>
+          <div class="irow"><small>INTERESTS</small><strong>AI • Development • Games</strong></div>
+          <div class="irow"><small>APPROACH</small><strong>Learn → Build → Improve</strong></div>
         </div>
       </div>
     </div>
 
-    <!-- ============ 01. ABOUT ============ -->
-    <section id="about" class="py-section px-gutter-md md:px-gutter-xl">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// ABOUT_ME</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold text-balance" data-h>
-            A little about <span class="text-brand-crimson">me</span>
-          </h2>
-          <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-sm" data-r>The person behind the code</p>
+    <div class="eyebrow sub2" data-r>// INTERESTS · What I'm into</div>
+    <div class="ig">
+      <div data-r style="--d:0ms"><div class="card tilt" data-tilt><div class="ico">💻</div><h3>Programming</h3><p>Writing code, solving problems and learning programming concepts.</p></div></div>
+      <div data-r style="--d:90ms"><div class="card tilt" data-tilt><div class="ico">🤖</div><h3>Artificial Intelligence</h3><p>Exploring AI, machine learning and intelligent applications.</p></div></div>
+      <div data-r style="--d:180ms"><div class="card tilt" data-tilt><div class="ico">🌐</div><h3>Development</h3><p>Building websites, applications and useful software projects.</p></div></div>
+      <div data-r style="--d:270ms"><div class="card tilt" data-tilt><div class="ico">🎮</div><h3>Gaming</h3><p>Playing story-driven games and exploring technology behind games.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="sec" id="skills" data-no="02">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// TECH_STACK</div>
+      <h2 class="big" data-h>My <span class="g">Skills</span></h2>
+      <p class="sub" data-r>Technologies and tools I'm learning and using</p>
+    </div>
+    <div class="skg">
+      <div class="card sk" data-r style="--d:0ms"><h3>Programming</h3><div class="chips"><button class="chip" data-skill="Python">Python</button><button class="chip" data-skill="C++">C++</button></div></div>
+      <div class="card sk" data-r style="--d:90ms"><h3>Web Development</h3><div class="chips"><button class="chip" data-skill="HTML">HTML</button><button class="chip" data-skill="CSS">CSS</button><button class="chip" data-skill="JavaScript">JavaScript</button></div></div>
+      <div class="card sk" data-r style="--d:0ms"><h3>Development Tools</h3><div class="chips"><button class="chip" data-skill="Git">Git</button><button class="chip" data-skill="GitHub">GitHub</button><button class="chip" data-skill="VS Code">VS Code</button></div></div>
+      <div class="card sk" data-r style="--d:90ms"><h3>Other Technologies</h3><div class="chips"><button class="chip" data-skill="JSON">JSON</button><button class="chip" data-skill="PDF Processing">PDF Processing</button><button class="chip" data-skill="OOP">OOP</button><button class="chip" data-skill="APIs">APIs</button></div></div>
+    </div>
+    <div class="card skout" id="skout" data-r><span class="hintc">// tap any skill to see where I've used it</span></div>
+  </div>
+</section>
+
+<!-- ============ LEARNING ============ -->
+<section class="sec" id="learning" data-no="03">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// CURRENTLY_LEARNING</div>
+      <h2 class="big" data-h>What I'm <span class="g">learning</span></h2>
+    </div>
+    <div class="lg">
+      <div data-r style="--d:0ms"><div class="lc spin"><div><div class="n">01 · LEARNING NOW</div><h3>C++ &amp; Data Structures</h3><p>Improving programming fundamentals through C++, problem solving and Data Structures &amp; Algorithms.</p></div></div></div>
+      <div data-r style="--d:100ms"><div class="lc spin"><div><div class="n">02 · LEARNING NOW</div><h3>Artificial Intelligence</h3><p>Exploring AI concepts, machine learning fundamentals, APIs and AI-powered applications.</p></div></div></div>
+      <div data-r style="--d:0ms"><div class="lc spin"><div><div class="n">03 · LEARNING NOW</div><h3>Web Development</h3><p>Learning how frontend technologies work together to create interactive websites and applications.</p></div></div></div>
+      <div data-r style="--d:100ms"><div class="lc spin"><div><div class="n">04 · LEARNING NOW</div><h3>Development &amp; Engineering Tools</h3><p>Expanding technical knowledge through tools and technologies used in college and software development.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="sec" id="projects" data-no="04">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// MY_WORK</div>
+      <h2 class="big" data-h>Things I've <span class="g">built</span></h2>
+      <p class="sub" data-r>A collection of my programming projects and experiments</p>
+    </div>
+    <div class="pctl" data-r>
+      <input id="psearch" type="search" placeholder="Search projects… (try: json, discord, pdf)" autocomplete="off" aria-label="Search projects">
+      <div class="pf" id="pf">
+        <button class="fb on" data-f="all">All</button><button class="fb" data-f="ai">AI</button><button class="fb" data-f="automation">Automation</button><button class="fb" data-f="api">API</button><button class="fb" data-f="cli">CLI</button><button class="fb" data-f="oop">OOP</button>
+      </div>
+    </div>
+    <div class="pcount" id="pcount"></div>
+    <div class="plist" id="plist"></div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="sec" id="journey" data-no="05">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// DEVELOPER_PROFILE</div>
+      <h2 class="big" data-h>My <span class="g">Development</span> Journey</h2>
+      <p class="sub" data-r>From programming fundamentals to building practical applications</p>
+    </div>
+    <div class="jr" id="jr">
+      <div class="jline"><div class="jfill" id="jfill"></div></div>
+      <div class="jitem"><div class="jdot"></div><div class="card jc" data-r="l"><div class="tg">STEP 01</div><h3>☕ Java</h3><p>Java was the foundation of my programming journey. I started by developing programming fundamentals, building logical thinking and problem-solving skills, and learning Data Structures and Algorithms.</p></div></div>
+      <div class="jitem"><div class="jdot"></div><div class="card jc" data-r="r"><div class="tg">STEP 02</div><h3>🐍 Python</h3><p>After building my programming foundation with Java, I moved to Python and began applying my programming knowledge by creating practical applications and projects.</p></div></div>
+      <div class="jitem"><div class="jdot"></div><div class="card jc" data-r="l"><div class="tg">STEP 03</div><h3>🛠️ Practical Python</h3><p>I expanded my Python skills by working with JSON data persistence, file handling, the OS module, PyPDF, APIs and other libraries to build more practical applications.</p></div></div>
+      <div class="jitem"><div class="jdot"></div><div class="card jc" data-r="r"><div class="tg">STEP 04</div><h3>⚡ C++</h3><p>I am currently learning and using C++ as part of my college coursework while strengthening my programming, problem-solving and Data Structures and Algorithms skills.</p></div></div>
+      <div class="jitem"><div class="jdot"></div><div class="card jc" data-r="l"><div class="tg">STEP 05 · NOW</div><h3>🤖 AI &amp; Development</h3><p>I'm expanding my knowledge into Artificial Intelligence, web development and software development while continuing to strengthen my core programming skills.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACADEMICS + EDUCATION ============ -->
+<section class="sec" id="academics" data-no="06">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// ACADEMICS</div>
+      <h2 class="big" data-h>Academic <span class="g">Performance</span></h2>
+    </div>
+    <div class="rgs">
+      <div class="card rg" data-r style="--pct:94.4;--d:0ms"><div class="rgw"><svg viewBox="0 0 140 140"><circle class="bgc" cx="70" cy="70" r="60"/><circle class="fgc" cx="70" cy="70" r="60"/></svg><div class="rgn"><span><span class="count" data-to="94.4" data-dec="1">0</span>%</span></div></div><h3>Class 10</h3><p>2024</p></div>
+      <div class="card rg" data-r style="--pct:90;--d:120ms"><div class="rgw"><svg viewBox="0 0 140 140"><circle class="bgc" cx="70" cy="70" r="60"/><circle class="fgc" cx="70" cy="70" r="60"/></svg><div class="rgn"><span><span class="count" data-to="90" data-dec="0">0</span>%</span></div></div><h3>Class 12</h3><p>2026</p></div>
+      <div class="card rg" data-r style="--pct:84;--d:240ms"><div class="rgw"><svg viewBox="0 0 140 140"><circle class="bgc" cx="70" cy="70" r="60"/><circle class="fgc" cx="70" cy="70" r="60"/></svg><div class="rgn"><span><span class="count" data-to="84" data-dec="0">0</span>%ile</span></div></div><h3>JEE Main</h3><p>2026</p></div>
+    </div>
+
+    <div class="sh" style="margin:clamp(70px,10vw,120px) 0 clamp(30px,5vw,56px)">
+      <div class="eyebrow" data-r>// EDUCATION</div>
+      <h2 class="big" data-h style="font-size:clamp(36px,6.4vw,84px)">My <span class="g">Education</span></h2>
+    </div>
+    <div class="eg">
+      <div data-r="l"><div class="card edc"><div class="yr">2026 — PRESENT</div><h3>Computer Science / CSIT</h3><p>Currently pursuing my undergraduate studies with a focus on computer science and technology.</p></div></div>
+      <div data-r="r"><div class="card edc"><div class="yr">SCHOOL</div><h3>Senior Secondary Education</h3><p>Completed school education with a focus on Physics, Chemistry, Mathematics, Biology and Computer-related learning.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GOALS ============ -->
+<section class="sec" id="goals" data-no="07">
+  <div class="wrap">
+    <div class="sh">
+      <div class="eyebrow" data-r>// FUTURE</div>
+      <h2 class="big" data-h>Where I'm <span class="g">heading</span></h2>
+    </div>
+    <div class="gg">
+      <div data-r style="--d:0ms"><div class="card goal tilt" data-tilt><div class="num g">01</div><h3>Strong Programming</h3><p>Build strong fundamentals in programming, algorithms and problem solving.</p></div></div>
+      <div data-r style="--d:110ms"><div class="card goal tilt" data-tilt><div class="num g">02</div><h3>AI &amp; Software</h3><p>Learn AI and combine it with software development to build useful applications.</p></div></div>
+      <div data-r style="--d:220ms"><div class="card goal tilt" data-tilt><div class="num g">03</div><h3>Build Bigger Projects</h3><p>Move from smaller applications toward larger, more complete software projects.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec" id="contact" data-no="08">
+  <div class="wrap">
+    <div class="eyebrow" data-r>// CONTACT</div>
+    <h2 class="cbig" data-h>Let's <span class="g">Connect.</span></h2>
+    <div class="cg">
+      <div>
+        <p class="lead" data-r>Whether it's programming, technology, development or just sharing ideas — feel free to connect with me.</p>
+        <div class="soc" data-r>
+          <a class="btn p mag" href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="btn mag" href="https://www.linkedin.com/in/pranjal-gupta-3b879142b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn mag" href="https://www.instagram.com/_pranshu__gupta_" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
         </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-          <div class="lg:col-span-7 space-y-gutter-md" data-r="l">
-            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg font-bold">
-              Hello, I&#39;m <span class="text-brand-cyan">Pranjal Gupta.</span>
-            </h3>
-            <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">I&#39;m a Computer Science student with a strong interest in programming and technology.</p>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">I started my programming journey with Python and have worked on different projects to understand programming, object-oriented programming, file handling, JSON persistence and application development.</p>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">I&#39;m currently expanding my knowledge with C++, Data Structures and Algorithms, web development and Artificial Intelligence.</p>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">I enjoy learning by actually building things rather than only studying concepts. My goal is to continuously improve my programming skills and eventually build larger and more useful software.</p>
-          </div>
-
-          <div class="lg:col-span-5" data-r="r">
-            <div data-tilt class="holo bento-spot relative rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-[6px_6px_0px_0px_#00E5FF] transition-transform duration-card-snap">
-              <div class="flex items-center gap-gutter-md pb-gutter-md border-b-2 border-dashed border-light-outline-variant dark:border-dark-outline-variant">
-                <div class="w-14 h-14 rounded-md bg-brand-crimson text-brand-void grid place-items-center font-display text-headline-md font-extrabold border-2 border-light-on-surface dark:border-dark-on-surface">
-                  PG
-                </div>
-                <div>
-                  <div class="flex items-center gap-2 font-label text-label-sm text-brand-cyan">
-                    <span class="w-2 h-2 rounded-full bg-brand-emerald animate-pulse"></span>
-                    <span>DEVELOPER ID</span>
-                  </div>
-                  <div class="font-headline text-title-md font-bold">Pranjal Gupta</div>
-                </div>
-              </div>
-              <div class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant mt-gutter-sm">
-                <div class="py-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">NAME</span><strong class="font-medium">Pranjal Gupta</strong></div>
-                <div class="py-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">FIELD</span><strong class="font-medium">Computer Science</strong></div>
-                <div class="py-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">PRIMARY INTEREST</span><strong class="font-medium">Programming &amp; Technology</strong></div>
-                <div class="py-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">CURRENT LANGUAGES</span><strong class="font-medium">Python • C++</strong></div>
-                <div class="py-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">INTERESTS</span><strong class="font-medium">AI • Development • Games</strong></div>
-                <div class="pt-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">APPROACH</span><strong class="font-medium text-brand-cyan">Learn → Build → Improve</strong></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interests 4-col Bento -->
-        <div class="font-label text-label-sm text-brand-crimson mt-gutter-xl mb-gutter-md" data-r>// INTERESTS · What I&#39;m into</div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
-          <div data-r style="--d:0ms" class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-crimson hover:-translate-y-1 transition-transform duration-card-snap h-full">
-            <div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant grid place-items-center text-brand-crimson mb-gutter-md">
-              <span class="material-symbols-outlined text-headline-md">code</span>
-            </div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Programming</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Writing code, solving problems and learning programming concepts.</p>
-          </div>
-          <div data-r style="--d:80ms" class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-cyan hover:-translate-y-1 transition-transform duration-card-snap h-full">
-            <div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant grid place-items-center text-brand-cyan mb-gutter-md">
-              <span class="material-symbols-outlined text-headline-md">smart_toy</span>
-            </div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Artificial Intelligence</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Exploring AI, machine learning and intelligent applications.</p>
-          </div>
-          <div data-r style="--d:160ms" class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-crimson hover:-translate-y-1 transition-transform duration-card-snap h-full">
-            <div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant grid place-items-center text-brand-crimson mb-gutter-md">
-              <span class="material-symbols-outlined text-headline-md">public</span>
-            </div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Development</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Building websites, applications and useful software projects.</p>
-          </div>
-          <div data-r style="--d:240ms" class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-cyan hover:-translate-y-1 transition-transform duration-card-snap h-full">
-            <div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant grid place-items-center text-brand-cyan mb-gutter-md">
-              <span class="material-symbols-outlined text-headline-md">sports_esports</span>
-            </div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Gaming</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Playing story-driven games and exploring technology behind games.</p>
-          </div>
+        <div data-r>
+          <a class="mail" href="mailto:cool.vishalgupta333@gmail.com">👉 cool.vishalgupta333@gmail.com</a><br>
+          <button class="copy" id="copyMail" type="button">⧉ Copy email</button>
         </div>
       </div>
-    </section>
-
-    <!-- ============ 02. SKILLS ============ -->
-    <section id="skills" class="py-section px-gutter-md md:px-gutter-xl bg-light-surface-container-low/50 dark:bg-dark-surface-container-low/50 border-y-2 border-light-outline-variant dark:border-dark-outline-variant">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// TECH_STACK</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold" data-h>
-            My <span class="text-brand-cyan">Skills</span>
-          </h2>
-          <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-sm" data-r>Technologies and tools I&#39;m learning and using</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
-          <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg" data-r>
-            <h3 class="font-label text-label-lg text-brand-crimson uppercase mb-gutter-md">Programming</h3>
-            <div class="flex flex-wrap gap-gutter-sm">
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="Python">Python</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="C++">C++</button>
-            </div>
-          </div>
-
-          <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg" data-r>
-            <h3 class="font-label text-label-lg text-brand-crimson uppercase mb-gutter-md">Web Development</h3>
-            <div class="flex flex-wrap gap-gutter-sm">
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="HTML">HTML</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="CSS">CSS</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="JavaScript">JavaScript</button>
-            </div>
-          </div>
-
-          <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg" data-r>
-            <h3 class="font-label text-label-lg text-brand-crimson uppercase mb-gutter-md">Development Tools</h3>
-            <div class="flex flex-wrap gap-gutter-sm">
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="Git">Git</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="GitHub">GitHub</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="VS Code">VS Code</button>
-            </div>
-          </div>
-
-          <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg" data-r>
-            <h3 class="font-label text-label-lg text-brand-crimson uppercase mb-gutter-md">Other Technologies</h3>
-            <div class="flex flex-wrap gap-gutter-sm">
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="JSON">JSON</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="PDF Processing">PDF Processing</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="OOP">OOP</button>
-              <button type="button" class="chip px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan hover:text-brand-cyan transition-colors" data-skill="APIs">APIs</button>
-            </div>
-          </div>
-        </div>
-
-        <div id="skout" class="mt-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg min-h-[120px] shadow-[4px_4px_0px_0px_#00E5FF]" data-r>
-          <span class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">// tap any skill to see where I&#39;ve used it</span>
-        </div>
+      <div data-r="r">
+        <form class="card cf" id="cform" action="https://formsubmit.co/cool.vishalgupta333@gmail.com" method="POST">
+          <h3>Send me a message</h3>
+          <div class="fld"><input id="cname" name="name" placeholder=" " required autocomplete="name"><label for="cname">Your name</label></div>
+          <div class="fld"><input id="cemail" name="email" type="email" placeholder=" " required autocomplete="email"><label for="cemail">Your email (so I can reply)</label></div>
+          <div class="fld"><textarea id="cmsg" name="message" placeholder=" " required></textarea><label for="cmsg">Your message</label></div>
+          <input type="text" name="_honey" id="choney" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <button class="btn p" type="submit" id="csend"><span class="sp"></span><span id="csendT">Send message ↗</span></button>
+          <div class="st" id="cst" role="status" aria-live="polite">Your message goes straight to my inbox.</div>
+        </form>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <!-- ============ 03. LEARNING ============ -->
-    <section id="learning" class="py-section px-gutter-md md:px-gutter-xl">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// CURRENTLY_LEARNING</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold" data-h>
-            What I&#39;m <span class="text-brand-crimson">learning</span>
-          </h2>
-        </div>
+</main>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
-          <div data-r style="--d:0ms" class="conic-ring p-0.5 rounded-lg">
-            <div class="h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container p-gutter-lg">
-              <div class="flex items-center gap-2 font-label text-label-sm text-brand-crimson mb-gutter-md">
-                <span class="w-2 h-2 rounded-full bg-brand-crimson animate-pulse"></span>
-                <span>01 · LEARNING NOW</span>
-              </div>
-              <h3 class="font-headline text-title-md font-bold mb-gutter-xs">C++ &amp; Data Structures</h3>
-              <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Improving programming fundamentals through C++, problem solving and Data Structures &amp; Algorithms.</p>
-            </div>
-          </div>
+<footer>
+  <p>© 2026 <span>Pranjal Gupta</span> · Built with HTML, CSS &amp; JavaScript</p>
+  <a href="#home" data-nav>↑ Back to top</a>
+</footer>
+<button id="up" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
 
-          <div data-r style="--d:80ms" class="conic-ring p-0.5 rounded-lg">
-            <div class="h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container p-gutter-lg">
-              <div class="flex items-center gap-2 font-label text-label-sm text-brand-cyan mb-gutter-md">
-                <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
-                <span>02 · LEARNING NOW</span>
-              </div>
-              <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Artificial Intelligence</h3>
-              <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Exploring AI concepts, machine learning fundamentals, APIs and AI-powered applications.</p>
-            </div>
-          </div>
+<script>
+'use strict';
+/* =====================================================
+   EDIT ME — your details
+===================================================== */
+const EMAIL='cool.vishalgupta333@gmail.com';
 
-          <div data-r style="--d:160ms" class="conic-ring p-0.5 rounded-lg">
-            <div class="h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container p-gutter-lg">
-              <div class="flex items-center gap-2 font-label text-label-sm text-brand-crimson mb-gutter-md">
-                <span class="w-2 h-2 rounded-full bg-brand-crimson animate-pulse"></span>
-                <span>03 · LEARNING NOW</span>
-              </div>
-              <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Web Development</h3>
-              <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Learning how frontend technologies work together to create interactive websites and applications.</p>
-            </div>
-          </div>
+/* ADD MORE PROJECTS HERE — just copy one block */
+const PROJECTS=[
+  {name:'UNIVERSAL QUICKDROP',
+   desc:'A QR-paired, local-network file and text sharing tool designed to move content directly between Windows and Android devices without relying on cloud storage or messaging apps.',
+   tech:['Python','FastAPI','QR Pairing','File Transfer'],cats:['automation','api'],
+   url:'https://github.com/PRANJALxDEVxAI/Universal-QuickDrop.git'},
+  {name:'PC COMPANION — MOBILE AS DOCK',
+   desc:'A self-hosted PC companion and Android dock system with a live dashboard for system metrics, app launching, media and volume controls, and real-time communication.',
+   tech:['Python','FastAPI','WebSockets','Android'],cats:['automation','api'],
+   url:'https://github.com/PRANJALxDEVxAI/PC-COMPANION-MOBILE-AS-DOCK-SYSTEM-.git'},
+  {name:'LOG ANALYZER',
+   desc:'A desktop log-analysis tool that parses log files, highlights errors and recurring issues, and exports structured JSON or CSV reports.',
+   tech:['Python','CustomTkinter','Log Parsing','JSON/CSV'],cats:['cli','automation'],
+   url:'https://github.com/PRANJALxDEVxAI/log-analyzer.git'},
+  {name:'API HEALTH MONITOR',
+   desc:'A Python desktop application for monitoring API endpoints, checking availability and response times, and running configurable background health checks.',
+   tech:['Python','CustomTkinter','REST API','Monitoring'],cats:['api','automation'],
+   url:'https://github.com/PRANJALxDEVxAI/api-health-monitor.git'},
+  {name:'EMAIL AUTOMATION',
+   desc:'A Python-based email automation tool using Gmail SMTP with support for CC, BCC, multiple attachments, and secure environment-based credentials.',
+   tech:['Python','Automation','API'],cats:['automation','api'],
+   url:'https://github.com/PRANJALxDEVxAI/email-automation-gmail-smtp.git'},
+  {name:'FRIDAY AI ASSISTANT',
+   desc:'A Python-based personal AI voice assistant inspired by JARVIS/FRIDAY, combining speech recognition, Gemini AI, text-to-speech, persistent conversation history, and a real-time sci-fi desktop interface.',
+   tech:['Python','AI','Automation'],cats:['ai','automation'],
+   url:'https://github.com/PRANJALxDEVxAI/FRIDAY-AI-Personal-Voice-Assistant.git'},
+  {name:'DISCORD CHATBOT',
+   desc:'An AI-powered Discord bot built with Python and the OpenAI API for answering questions and assisting users in real time.',
+   tech:['Python','OpenAI API','Discord'],cats:['ai','api'],
+   url:'https://github.com/PRANJALxDEVxAI/discord-ai-bot-openai.git'},
+  {name:'PDF TOOLKIT',
+   desc:'A command-line PDF Toolkit built with Python and PyPDF featuring PDF merging, splitting, rotation, text extraction, and metadata viewing.',
+   tech:['Python','PyPDF','CLI'],cats:['cli'],
+   url:'https://github.com/PRANJALxDEVxAI/pdf-toolkit-python.git'},
+  {name:'EXPENSE TRACKER',
+   desc:'A command-line Expense Tracker built with Python using Object-Oriented Programming (OOP) and JSON storage. Manage daily expenses with features like add, update, delete, search, and persistent data saving.',
+   tech:['Python','OOP','JSON'],cats:['cli','oop'],
+   url:'https://github.com/PRANJALxDEVxAI/expense-tracker-python.git'},
+  {name:'BANK MANAGEMENT SYSTEM',
+   desc:'A menu-driven Python bank management system using Object-Oriented Programming and JSON-based data persistence.',
+   tech:['Python','OOP','JSON'],cats:['cli','oop'],
+   url:'https://github.com/PRANJALxDEVxAI/bank-management-system.git'},
+  {name:'SECURITY MANAGER',
+   desc:'A secure command-line password manager built with Python that stores, retrieves, updates, and manages user credentials using JSON-based persistent storage.',
+   tech:['Python','JSON','OOP'],cats:['cli','oop'],
+   url:'https://github.com/PRANJALxDEVxAI/password-vault-python.git'},
+  {name:'OS MODULE REMINDING SYSTEM',
+   desc:'A Python application that reminds users to drink water at regular intervals to promote healthy hydration habits.',
+   tech:['Python','OS Module'],cats:['automation'],
+   url:'https://github.com/PRANJALxDEVxAI/water-drinking-reminder-python.git'},
+  {name:'NEWS API INTEGRATION',
+   desc:'A Python application that fetches and displays the latest news articles using a News API in an organised manner.',
+   tech:['Python','API','JSON'],cats:['api'],
+   url:'https://github.com/PRANJALxDEVxAI/news-app-python.git'},
+  {name:'AI-DOCUMENT-INTELLIGENCE',
+   desc:'A beginner-built RAG system that answers questions about PDF documents using semantic search, embeddings, and Google Gemini.',
+   tech:['Python','AUTOMATION','RAG/API'],cats:['ai','automation','api'],
+   url:'https://github.com/PRANJALxDEVxAI/AI-DOCUMENT-INTELLIGENCE.git'},
+  {name:'SMART-FILE-ORGANISER-(ADVANCED)',
+   desc:'Python CLI tool that organizes your Downloads folder by file type, date, or custom rules, with preview mode and undo.',
+   tech:['Python','OS','AUTOMATION'],cats:['cli','automation'],
+   url:'https://github.com/PRANJALxDEVxAI/SMART-FILE-ORGANIZER-ADVANCED-.git'}
+];
 
-          <div data-r style="--d:240ms" class="conic-ring p-0.5 rounded-lg">
-            <div class="h-full rounded-md bg-light-surface-container dark:bg-dark-surface-container p-gutter-lg">
-              <div class="flex items-center gap-2 font-label text-label-sm text-brand-cyan mb-gutter-md">
-                <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
-                <span>04 · LEARNING NOW</span>
-              </div>
-              <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Development &amp; Engineering Tools</h3>
-              <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Expanding technical knowledge through tools and technologies used in college and software development.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+/* =====================================================
+   HELPERS
+===================================================== */
+const $=id=>document.getElementById(id);
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fine=matchMedia('(pointer:fine)').matches;
+const root=document.documentElement;
+const SECTIONS=[['home','Home'],['about','About'],['skills','Skills'],['learning','Learning'],['projects','Works'],['journey','Journey'],['academics','Academics'],['goals','Goals'],['contact','Contact']];
 
-    <!-- ============ 04. PROJECTS ============ -->
-    <section id="projects" class="py-section px-gutter-md md:px-gutter-xl bg-light-surface-container-low/50 dark:bg-dark-surface-container-low/50 border-y-2 border-light-outline-variant dark:border-dark-outline-variant">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// MY_WORK</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold" data-h>
-            Things I&#39;ve <span class="text-brand-cyan">built</span>
-          </h2>
-          <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-sm" data-r>A collection of my programming projects and experiments</p>
-        </div>
+let tt;
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1900)}
+function copyText(txt,msg){
+  const ok=()=>toast(msg||'Copied!');
+  const fb=()=>{const a=document.createElement('textarea');a.value=txt;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();ok()};
+  try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}
+}
 
-        <div class="flex flex-wrap items-center gap-gutter-md mb-gutter-md" data-r>
-          <input id="psearch" type="search" placeholder="Search projects… (try: json, discord, pdf)" autocomplete="off" aria-label="Search projects" class="flex-1 min-w-[260px] px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border-2 border-light-outline-variant dark:border-dark-outline-variant focus:border-brand-crimson focus:ring-0 outline-none font-body text-body-md">
-          <div class="flex flex-wrap gap-gutter-sm" id="pf">
-            <button type="button" class="fb px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-brand-crimson text-brand-void border-2 border-brand-crimson" data-f="all">All</button>
-            <button type="button" class="fb px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan" data-f="ai">AI</button>
-            <button type="button" class="fb px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan" data-f="automation">Automation</button>
-            <button type="button" class="fb px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan" data-f="api">API</button>
-            <button type="button" class="fb px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan" data-f="cli">CLI</button>
-            <button type="button" class="fb px-gutter-md py-gutter-sm rounded-full font-label text-label-lg bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-2 border-light-outline-variant dark:border-dark-outline-variant hover:border-brand-cyan" data-f="oop">OOP</button>
-          </div>
-        </div>
-
-        <div id="pcount" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-md"></div>
-        <div id="plist" class="border-t-2 border-light-outline-variant dark:border-dark-outline-variant"></div>
-      </div>
-    </section>
-
-    <!-- ============ 05. JOURNEY ============ -->
-    <section id="journey" class="py-section px-gutter-md md:px-gutter-xl">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// DEVELOPER_PROFILE</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold" data-h>
-            My <span class="text-brand-crimson">Development</span> Journey
-          </h2>
-          <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-gutter-sm" data-r>From programming fundamentals to building practical applications</p>
-        </div>
-
-        <div class="relative" id="jr">
-          <div class="absolute top-0 bottom-0 left-4 md:left-1/2 w-0.5 md:-ml-px bg-light-outline-variant dark:bg-dark-outline-variant">
-            <div id="jfill" class="w-full h-full bg-brand-crimson origin-top scale-y-0"></div>
-          </div>
-
-          <div class="space-y-gutter-xl">
-            <div class="jitem relative pl-12 md:pl-0 md:w-1/2 md:pr-12">
-              <div class="jdot absolute top-7 left-2 md:left-auto md:-right-2.5 w-5 h-5 rounded-full bg-light-surface dark:bg-dark-surface border-4 border-light-outline-variant dark:border-dark-outline-variant transition-colors"></div>
-              <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:text-right" data-r="l">
-                <div class="font-label text-label-sm text-brand-crimson mb-gutter-xs">STEP 01</div>
-                <h3 class="font-headline text-headline-md font-bold mb-gutter-xs">Java</h3>
-                <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Java was the foundation of my programming journey. I started by developing programming fundamentals, building logical thinking and problem-solving skills, and learning Data Structures and Algorithms.</p>
-              </div>
-            </div>
-
-            <div class="jitem relative pl-12 md:pl-12 md:w-1/2 md:ml-[50%]">
-              <div class="jdot absolute top-7 left-2 md:-left-2.5 w-5 h-5 rounded-full bg-light-surface dark:bg-dark-surface border-4 border-light-outline-variant dark:border-dark-outline-variant transition-colors"></div>
-              <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg" data-r="r">
-                <div class="font-label text-label-sm text-brand-cyan mb-gutter-xs">STEP 02</div>
-                <h3 class="font-headline text-headline-md font-bold mb-gutter-xs">Python</h3>
-                <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">After building my programming foundation with Java, I moved to Python and began applying my programming knowledge by creating practical applications and projects.</p>
-              </div>
-            </div>
-
-            <div class="jitem relative pl-12 md:pl-0 md:w-1/2 md:pr-12">
-              <div class="jdot absolute top-7 left-2 md:left-auto md:-right-2.5 w-5 h-5 rounded-full bg-light-surface dark:bg-dark-surface border-4 border-light-outline-variant dark:border-dark-outline-variant transition-colors"></div>
-              <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:text-right" data-r="l">
-                <div class="font-label text-label-sm text-brand-crimson mb-gutter-xs">STEP 03</div>
-                <h3 class="font-headline text-headline-md font-bold mb-gutter-xs">Practical Python</h3>
-                <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">I expanded my Python skills by working with JSON data persistence, file handling, the OS module, PyPDF, APIs and other libraries to build more practical applications.</p>
-              </div>
-            </div>
-
-            <div class="jitem relative pl-12 md:pl-12 md:w-1/2 md:ml-[50%]">
-              <div class="jdot absolute top-7 left-2 md:-left-2.5 w-5 h-5 rounded-full bg-light-surface dark:bg-dark-surface border-4 border-light-outline-variant dark:border-dark-outline-variant transition-colors"></div>
-              <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg" data-r="r">
-                <div class="font-label text-label-sm text-brand-cyan mb-gutter-xs">STEP 04</div>
-                <h3 class="font-headline text-headline-md font-bold mb-gutter-xs">C++</h3>
-                <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">I am currently learning and using C++ as part of my college coursework while strengthening my programming, problem-solving and Data Structures and Algorithms skills.</p>
-              </div>
-            </div>
-
-            <div class="jitem relative pl-12 md:pl-0 md:w-1/2 md:pr-12">
-              <div class="jdot absolute top-7 left-2 md:left-auto md:-right-2.5 w-5 h-5 rounded-full bg-light-surface dark:bg-dark-surface border-4 border-light-outline-variant dark:border-dark-outline-variant transition-colors"></div>
-              <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:text-right" data-r="l">
-                <div class="font-label text-label-sm text-brand-crimson mb-gutter-xs">STEP 05 · NOW</div>
-                <h3 class="font-headline text-headline-md font-bold mb-gutter-xs">AI &amp; Development</h3>
-                <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">I&#39;m expanding my knowledge into Artificial Intelligence, web development and software development while continuing to strengthen my core programming skills.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 06. ACADEMICS + EDUCATION ============ -->
-    <section id="academics" class="py-section px-gutter-md md:px-gutter-xl bg-light-surface-container-low/50 dark:bg-dark-surface-container-low/50 border-y-2 border-light-outline-variant dark:border-dark-outline-variant">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// ACADEMICS</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold" data-h>
-            Academic <span class="text-brand-cyan">Performance</span>
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
-          <div class="rg bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl text-center" data-r style="--pct:94.4;--d:0ms">
-            <div class="relative w-40 h-40 mx-auto mb-gutter-md">
-              <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90">
-                <circle cx="70" cy="70" r="60" fill="none" stroke-width="10" class="stroke-light-outline-variant dark:stroke-dark-outline-variant"></circle>
-                <circle cx="70" cy="70" r="60" fill="none" stroke-width="10" stroke-linecap="round" stroke="url(#gr)" class="fgc"></circle>
-              </svg>
-              <div class="absolute inset-0 grid place-items-center font-display text-headline-lg font-extrabold tabular-nums">
-                <span><span class="count" data-to="94.4" data-dec="1">0</span>%</span>
-              </div>
-            </div>
-            <h3 class="font-headline text-title-md font-bold">Class 10</h3>
-            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2024</p>
-          </div>
-
-          <div class="rg bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl text-center" data-r style="--pct:90;--d:100ms">
-            <div class="relative w-40 h-40 mx-auto mb-gutter-md">
-              <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90">
-                <circle cx="70" cy="70" r="60" fill="none" stroke-width="10" class="stroke-light-outline-variant dark:stroke-dark-outline-variant"></circle>
-                <circle cx="70" cy="70" r="60" fill="none" stroke-width="10" stroke-linecap="round" stroke="url(#gr)" class="fgc"></circle>
-              </svg>
-              <div class="absolute inset-0 grid place-items-center font-display text-headline-lg font-extrabold tabular-nums">
-                <span><span class="count" data-to="90" data-dec="0">0</span>%</span>
-              </div>
-            </div>
-            <h3 class="font-headline text-title-md font-bold">Class 12</h3>
-            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2026</p>
-          </div>
-
-          <div class="rg bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-xl text-center" data-r style="--pct:84;--d:200ms">
-            <div class="relative w-40 h-40 mx-auto mb-gutter-md">
-              <svg viewBox="0 0 140 140" class="w-full h-full -rotate-90">
-                <circle cx="70" cy="70" r="60" fill="none" stroke-width="10" class="stroke-light-outline-variant dark:stroke-dark-outline-variant"></circle>
-                <circle cx="70" cy="70" r="60" fill="none" stroke-width="10" stroke-linecap="round" stroke="url(#gr)" class="fgc"></circle>
-              </svg>
-              <div class="absolute inset-0 grid place-items-center font-display text-headline-lg font-extrabold tabular-nums">
-                <span><span class="count" data-to="84" data-dec="0">0</span>%ile</span>
-              </div>
-            </div>
-            <h3 class="font-headline text-title-md font-bold">JEE Main</h3>
-            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2026</p>
-          </div>
-        </div>
-
-        <div class="mt-gutter-xl pt-gutter-lg">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// EDUCATION</div>
-          <h2 class="font-display text-headline-lg-mobile md:text-headline-lg font-extrabold mb-gutter-lg" data-h>
-            My <span class="text-brand-crimson">Education</span>
-          </h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
-            <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-[4px_4px_0px_0px_#FF2E54]" data-r="l">
-              <div class="font-label text-label-sm text-brand-crimson mb-gutter-xs">2026 — PRESENT</div>
-              <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Computer Science / CSIT</h3>
-              <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Currently pursuing my undergraduate studies with a focus on computer science and technology.</p>
-            </div>
-            <div class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-[4px_4px_0px_0px_#00E5FF]" data-r="r">
-              <div class="font-label text-label-sm text-brand-cyan mb-gutter-xs">SCHOOL</div>
-              <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Senior Secondary Education</h3>
-              <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Completed school education with a focus on Physics, Chemistry, Mathematics, Biology and Computer-related learning.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 07. GOALS ============ -->
-    <section id="goals" class="py-section px-gutter-md md:px-gutter-xl">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="mb-gutter-xl">
-          <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// FUTURE</div>
-          <h2 class="font-display text-display-lg-mobile md:text-display-lg font-extrabold" data-h>
-            Where I&#39;m <span class="text-brand-crimson">heading</span>
-          </h2>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
-          <div data-r style="--d:0ms" data-tilt class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-crimson transition-colors">
-            <div class="font-display text-display-lg font-extrabold text-brand-crimson mb-gutter-sm">01</div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Strong Programming</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Build strong fundamentals in programming, algorithms and problem solving.</p>
-          </div>
-          <div data-r style="--d:100ms" data-tilt class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-cyan transition-colors">
-            <div class="font-display text-display-lg font-extrabold text-brand-cyan mb-gutter-sm">02</div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">AI &amp; Software</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Learn AI and combine it with software development to build useful applications.</p>
-          </div>
-          <div data-r style="--d:200ms" data-tilt class="bento-spot rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg hover:border-brand-crimson transition-colors">
-            <div class="font-display text-display-lg font-extrabold text-brand-crimson mb-gutter-sm">03</div>
-            <h3 class="font-headline text-title-md font-bold mb-gutter-xs">Build Bigger Projects</h3>
-            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Move from smaller applications toward larger, more complete software projects.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 08. CONTACT ============ -->
-    <section id="contact" class="py-section px-gutter-md md:px-gutter-xl bg-light-surface-container-low/50 dark:bg-dark-surface-container-low/50 border-t-2 border-light-outline-variant dark:border-dark-outline-variant">
-      <div class="max-w-[1240px] mx-auto">
-        <div class="font-label text-label-sm text-brand-crimson mb-gutter-sm" data-r>// CONTACT</div>
-        <h2 class="font-display text-display-lg-mobile md:text-display-xl font-extrabold mb-gutter-xl" data-h>
-          Let&#39;s <span class="text-brand-cyan">Connect.</span>
-        </h2>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
-          <div class="lg:col-span-5 space-y-gutter-lg" data-r="l">
-            <p class="text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">
-              Whether it&#39;s programming, technology, development or just sharing ideas — feel free to connect with me.
-            </p>
-            <div class="flex flex-wrap gap-gutter-sm">
-              <a class="mag inline-flex items-center gap-2 px-gutter-lg py-gutter-md rounded-full bg-brand-crimson text-brand-void font-label text-label-lg border-2 border-light-on-surface dark:border-dark-on-surface shadow-[4px_4px_0px_0px_#00E5FF]" href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <a class="mag inline-flex items-center gap-2 px-gutter-lg py-gutter-md rounded-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:border-brand-cyan hover:text-brand-cyan" href="https://www.linkedin.com/in/pranjal-gupta-3b879142b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-              <a class="mag inline-flex items-center gap-2 px-gutter-lg py-gutter-md rounded-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:border-brand-crimson hover:text-brand-crimson" href="https://www.instagram.com/_pranshu__gupta_" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-            </div>
-            <div>
-              <a class="font-label text-label-lg text-brand-crimson hover:underline break-all" href="mailto:cool.vishalgupta333@gmail.com">cool.vishalgupta333@gmail.com</a>
-              <div class="mt-gutter-sm">
-                <button id="copyMail" type="button" class="inline-flex items-center gap-2 px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-brand-cyan hover:text-brand-cyan transition-colors">
-                  <span class="material-symbols-outlined text-body-md">content_copy</span>
-                  <span>Copy email</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7" data-r="r">
-            <form id="cform" action="https://formsubmit.co/cool.vishalgupta333@gmail.com" method="POST" class="rounded-md bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg md:p-gutter-xl shadow-[6px_6px_0px_0px_#FF2E54] space-y-gutter-md">
-              <h3 class="font-headline text-headline-md font-bold">Send me a message</h3>
-              <label class="flex flex-col gap-gutter-xs">
-                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Your name</span>
-                <input id="cname" name="name" type="text" placeholder="Your name" required autocomplete="name" class="w-full px-gutter-md py-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border-2 border-light-outline-variant dark:border-dark-outline-variant focus:border-brand-crimson focus:ring-0 outline-none">
-              </label>
-              <label class="flex flex-col gap-gutter-xs">
-                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Your email (so I can reply)</span>
-                <input id="cemail" name="email" type="email" placeholder="you@example.com" required autocomplete="email" class="w-full px-gutter-md py-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border-2 border-light-outline-variant dark:border-dark-outline-variant focus:border-brand-crimson focus:ring-0 outline-none">
-              </label>
-              <label class="flex flex-col gap-gutter-xs">
-                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Your message</span>
-                <textarea id="cmsg" name="message" rows="4" placeholder="Write your message..." required class="w-full px-gutter-md py-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border-2 border-light-outline-variant dark:border-dark-outline-variant focus:border-brand-crimson focus:ring-0 outline-none resize-y"></textarea>
-              </label>
-              <input type="text" name="_honey" id="choney" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <input type="hidden" name="_captcha" value="false">
-              <input type="hidden" name="_template" value="table">
-              <button id="csend" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-brand-crimson text-brand-void font-label text-label-lg border-2 border-light-on-surface dark:border-dark-on-surface shadow-[4px_4px_0px_0px_#00E5FF] hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform">
-                <span id="csendT">Send message ↗</span>
-              </button>
-              <div id="cst" role="status" aria-live="polite" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Your message goes straight to my inbox.</div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="relative z-10 border-t-2 border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-md md:px-gutter-xl py-gutter-lg pb-24 lg:pb-24 flex flex-wrap items-center justify-between gap-gutter-md font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
-    <p>© 2026 <span class="text-brand-crimson font-bold">Pranjal Gupta</span> · Built with HTML, CSS &amp; JavaScript</p>
-    <a href="#home" data-nav class="hover:text-brand-cyan transition-colors">↑ Back to top</a>
-  </footer>
-
-  <!-- BACK TO TOP + TOAST -->
-  <button id="up" type="button" aria-label="Back to top" class="fixed right-5 bottom-5 w-11 h-11 rounded-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-light-outline-variant dark:border-dark-outline-variant text-brand-crimson opacity-0 pointer-events-none translate-y-4 transition-all z-40 hover:border-brand-cyan">
-    <span class="material-symbols-outlined">arrow_upward</span>
-  </button>
-  <div id="toast" role="status" class="fixed left-1/2 bottom-20 -translate-x-1/2 translate-y-5 px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border-2 border-brand-crimson font-label text-label-sm opacity-0 pointer-events-none transition-all z-50"></div>
-
-  <script>
-    'use strict';
-    const EMAIL = 'cool.vishalgupta333@gmail.com';
-    const PROJECTS = [
-      { name: 'UNIVERSAL QUICKDROP', desc: 'A QR-paired, local-network file and text sharing tool designed to move content directly between Windows and Android devices without relying on cloud storage or messaging apps.', tech: ['Python', 'FastAPI', 'QR Pairing', 'File Transfer'], cats: ['automation', 'api'], url: 'https://github.com/PRANJALxDEVxAI/Universal-QuickDrop.git' },
-      { name: 'PC COMPANION — MOBILE AS DOCK', desc: 'A self-hosted PC companion and Android dock system with a live dashboard for system metrics, app launching, media and volume controls, and real-time communication.', tech: ['Python', 'FastAPI', 'WebSockets', 'Android'], cats: ['automation', 'api'], url: 'https://github.com/PRANJALxDEVxAI/PC-COMPANION-MOBILE-AS-DOCK-SYSTEM-.git' },
-      { name: 'LOG ANALYZER', desc: 'A desktop log-analysis tool that parses log files, highlights errors and recurring issues, and exports structured JSON or CSV reports.', tech: ['Python', 'CustomTkinter', 'Log Parsing', 'JSON/CSV'], cats: ['cli', 'automation'], url: 'https://github.com/PRANJALxDEVxAI/log-analyzer.git' },
-      { name: 'API HEALTH MONITOR', desc: 'A Python desktop application for monitoring API endpoints, checking availability and response times, and running configurable background health checks.', tech: ['Python', 'CustomTkinter', 'REST API', 'Monitoring'], cats: ['api', 'automation'], url: 'https://github.com/PRANJALxDEVxAI/api-health-monitor.git' },
-      { name: 'EMAIL AUTOMATION', desc: 'A Python-based email automation tool using Gmail SMTP with support for CC, BCC, multiple attachments, and secure environment-based credentials.', tech: ['Python', 'Automation', 'API'], cats: ['automation', 'api'], url: 'https://github.com/PRANJALxDEVxAI/email-automation-gmail-smtp.git' },
-      { name: 'FRIDAY AI ASSISTANT', desc: 'A Python-based personal AI voice assistant inspired by JARVIS/FRIDAY, combining speech recognition, Gemini AI, text-to-speech, persistent conversation history, and a real-time sci-fi desktop interface.', tech: ['Python', 'AI', 'Automation'], cats: ['ai', 'automation'], url: 'https://github.com/PRANJALxDEVxAI/FRIDAY-AI-Personal-Voice-Assistant.git' },
-      { name: 'DISCORD CHATBOT', desc: 'An AI-powered Discord bot built with Python and the OpenAI API for answering questions and assisting users in real time.', tech: ['Python', 'OpenAI API', 'Discord'], cats: ['ai', 'api'], url: 'https://github.com/PRANJALxDEVxAI/discord-ai-bot-openai.git' },
-      { name: 'PDF TOOLKIT', desc: 'A command-line PDF Toolkit built with Python and PyPDF featuring PDF merging, splitting, rotation, text extraction, and metadata viewing.', tech: ['Python', 'PyPDF', 'CLI'], cats: ['cli'], url: 'https://github.com/PRANJALxDEVxAI/pdf-toolkit-python.git' },
-      { name: 'EXPENSE TRACKER', desc: 'A command-line Expense Tracker built with Python using Object-Oriented Programming (OOP) and JSON storage. Manage daily expenses with features like add, update, delete, search, and persistent data saving.', tech: ['Python', 'OOP', 'JSON'], cats: ['cli', 'oop'], url: 'https://github.com/PRANJALxDEVxAI/expense-tracker-python.git' },
-      { name: 'BANK MANAGEMENT SYSTEM', desc: 'A menu-driven Python bank management system using Object-Oriented Programming and JSON-based data persistence.', tech: ['Python', 'OOP', 'JSON'], cats: ['cli', 'oop'], url: 'https://github.com/PRANJALxDEVxAI/bank-management-system.git' },
-      { name: 'SECURITY MANAGER', desc: 'A secure command-line password manager built with Python that stores, retrieves, updates, and manages user credentials using JSON-based persistent storage.', tech: ['Python', 'JSON', 'OOP'], cats: ['cli', 'oop'], url: 'https://github.com/PRANJALxDEVxAI/password-vault-python.git' },
-      { name: 'OS MODULE REMINDING SYSTEM', desc: 'A Python application that reminds users to drink water at regular intervals to promote healthy hydration habits.', tech: ['Python', 'OS Module'], cats: ['automation'], url: 'https://github.com/PRANJALxDEVxAI/water-drinking-reminder-python.git' },
-      { name: 'NEWS API INTEGRATION', desc: 'A Python application that fetches and displays the latest news articles using a News API in an organised manner.', tech: ['Python', 'API', 'JSON'], cats: ['api'], url: 'https://github.com/PRANJALxDEVxAI/news-app-python.git' },
-      { name: 'AI-DOCUMENT-INTELLIGENCE', desc: 'A beginner-built RAG system that answers questions about PDF documents using semantic search, embeddings, and Google Gemini.', tech: ['Python', 'AUTOMATION', 'RAG/API'], cats: ['ai', 'automation', 'api'], url: 'https://github.com/PRANJALxDEVxAI/AI-DOCUMENT-INTELLIGENCE.git' },
-      { name: 'SMART-FILE-ORGANISER-(ADVANCED)', desc: 'Python CLI tool that organizes your Downloads folder by file type, date, or custom rules, with preview mode and undo.', tech: ['Python', 'OS', 'AUTOMATION'], cats: ['cli', 'automation'], url: 'https://github.com/PRANJALxDEVxAI/SMART-FILE-ORGANIZER-ADVANCED-.git' }
-    ];
-
-    const $ = id => document.getElementById(id);
-    const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-    const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const fine = matchMedia('(pointer: fine)').matches;
-    const root = document.documentElement;
-    const SECTIONS = [['home', 'Home'], ['about', 'About'], ['skills', 'Skills'], ['learning', 'Learning'], ['projects', 'Works'], ['journey', 'Journey'], ['academics', 'Academics'], ['goals', 'Goals'], ['contact', 'Contact']];
-
-    let tt;
-    function toast(m) {
-      const t = $('toast');
-      t.textContent = m;
-      t.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-5');
-      t.classList.add('opacity-100', 'translate-y-0');
-      clearTimeout(tt);
-      tt = setTimeout(() => {
-        t.classList.add('opacity-0', 'pointer-events-none', 'translate-y-5');
-        t.classList.remove('opacity-100', 'translate-y-0');
-      }, 1900);
-    }
-
-    function copyText(txt, msg) {
-      const ok = () => toast(msg || 'Copied!');
-      const fb = () => {
-        const a = document.createElement('textarea');
-        a.value = txt; a.style.position = 'fixed'; a.style.opacity = '0';
-        document.body.appendChild(a); a.select();
-        try { document.execCommand('copy'); } catch (e) {}
-        a.remove(); ok();
-      };
-      try { navigator.clipboard.writeText(txt).then(ok, fb); } catch (e) { fb(); }
-    }
-
-    // Word mask split
-    function splitWords(el) {
-      let i = 0;
-      (function walk(node, cls) {
-        [...node.childNodes].forEach(ch => {
-          if (ch.nodeType === 3) {
-            const frag = document.createDocumentFragment();
-            ch.textContent.split(/(\s+)/).forEach(tok => {
-              if (!tok) return;
-              if (/^\s+$/.test(tok)) { frag.appendChild(document.createTextNode(' ')); return; }
-              const w = document.createElement('span'); w.className = 'w';
-              const s = document.createElement('span'); s.textContent = tok;
-              if (cls) s.className = cls;
-              s.style.transitionDelay = (i++ * 70) + 'ms';
-                  w.appendChild(s); frag.appendChild(w);
-            });
-            ch.replaceWith(frag);
-          } else if (ch.nodeType === 1 && ch.tagName !== 'BR') {
-            const c = ch.className || cls;
-            walk(ch, c);
-            ch.replaceWith(...ch.childNodes);
-          }
+/* ---------- split headings into masked words ---------- */
+function splitWords(el){
+  let i=0;
+  (function walk(node,cls){
+    [...node.childNodes].forEach(ch=>{
+      if(ch.nodeType===3){
+        const frag=document.createDocumentFragment();
+        ch.textContent.split(/(\s+)/).forEach(tok=>{
+          if(!tok)return;
+          if(/^\s+$/.test(tok)){frag.appendChild(document.createTextNode(' '));return}
+          const w=document.createElement('span');w.className='w';
+          const s=document.createElement('span');s.textContent=tok;
+          if(cls)s.className=cls;
+          s.style.transitionDelay=(i++*80)+'ms';
+          w.appendChild(s);frag.appendChild(w);
         });
-      })(el, '');
-    }
-    $$('[data-h]').forEach(splitWords);
-
-    // Hero kinetic letters
-    $$('#name .ln').forEach((ln, li) => {
-      const txt = ln.textContent; ln.textContent = '';
-      [...txt].forEach((c, i) => {
-        const s = document.createElement('span');
-        s.className = 'ch'; s.textContent = c;
-        s.style.setProperty('--i', i + li * 5);
-        ln.appendChild(s);
-      });
-    });
-
-    // Scramble text
-    function scramble(el, text, dur = 1000) {
-      if (rm) { el.textContent = text; return; }
-      const pool = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789<>/{}[]#$%&*+=';
-      const t0 = performance.now();
-      (function f(t) {
-        const p = Math.min((t - t0) / dur, 1);
-        let out = '';
-        for (let i = 0; i < text.length; i++) {
-          const c = text[i];
-          if (c === ' ' || c === '•') { out += c; continue; }
-          out += (i / text.length < p) ? c : pool[Math.random() * pool.length | 0];
-        }
-        el.textContent = out;
-        if (p < 1) requestAnimationFrame(f); else el.textContent = text;
-      })(t0);
-    }
-    const rolesEl = $('roles'), ROLES = 'Programmer • Developer • Tech Enthusiast';
-    rolesEl.addEventListener('mouseenter', () => scramble(rolesEl, ROLES, 650));
-
-    // Preloader
-    (function () {
-      const pre = $('pre'), pn = $('pn'), pb = $('pb');
-      let seen = false;
-      try { seen = sessionStorage.getItem('pg-pre'); } catch (e) {}
-      function go(skip) {
-        root.classList.add('ready');
-        try { sessionStorage.setItem('pg-pre', '1'); } catch (e) {}
-        if (skip) { pre.style.display = 'none'; } else { pre.classList.add('off'); setTimeout(() => { pre.style.display = 'none'; }, 900); }
-        setTimeout(() => scramble(rolesEl, ROLES, 1100), skip ? 400 : 800);
-      }
-      if (rm || seen) { go(true); return; }
-      const t0 = performance.now(), D = 950;
-      (function f(t) {
-        const p = Math.min((t - t0) / D, 1), v = Math.round(100 * (1 - Math.pow(1 - p, 2)));
-        pn.textContent = v; pb.style.transform = 'scaleX(' + (v / 100) + ')';
-        if (p < 1) requestAnimationFrame(f); else setTimeout(() => go(false), 140);
-      })(t0);
-    })();
-
-    // Theme toggle
-    function syncThemeIcon() {
-      const isDark = root.classList.contains('dark');
-      $('themeIco').textContent = isDark ? 'light_mode' : 'dark_mode';
-      document.querySelector('meta[name=theme-color]').setAttribute('content', isDark ? '#09090B' : '#FCF8FB');
-    }
-    $('themeBtn').addEventListener('click', () => {
-      root.classList.toggle('dark');
-      try { localStorage.setItem('pg-theme', root.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
-      syncThemeIcon();
-    });
-    syncThemeIcon();
-
-    // Live particle network + click shockwave
-    (function () {
-      const cv = $('bg'), ctx = cv.getContext('2d');
-      let w = 0, h = 0, dpr = 1, P = [], mx = -9999, my = -9999, raf = 0;
-      function size() {
-        dpr = Math.min(devicePixelRatio || 1, 2);
-        w = cv.width = Math.floor(innerWidth * dpr); h = cv.height = Math.floor(innerHeight * dpr);
-        cv.style.width = innerWidth + 'px'; cv.style.height = innerHeight + 'px';
-        const n = Math.round(Math.min(85, innerWidth * innerHeight / 17000));
-        P = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .42 * dpr, vy: (Math.random() - .5) * .42 * dpr, r: (Math.random() * 1.5 + .8) * dpr }));
-        if (rm) draw();
-      }
-      function draw() {
-        ctx.clearRect(0, 0, w, h);
-        const L = 135 * dpr, M = 210 * dpr;
-        for (let i = 0; i < P.length; i++) {
-          const p = P[i];
-          if (!rm) {
-            p.x += p.vx; p.y += p.vy;
-            if (p.x < 0 || p.x > w) p.vx *= -1;
-            if (p.y < 0 || p.y > h) p.vy *= -1;
-          }
-          const dx = mx - p.x, dy = my - p.y, d = Math.hypot(dx, dy);
-          if (d < M && !rm) { p.x += dx * .005; p.y += dy * .005; }
-          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832);
-          ctx.fillStyle = i % 3 === 0 ? 'rgba(0,229,255,.65)' : 'rgba(255,46,84,.65)';
-          ctx.fill();
-          for (let j = i + 1; j < P.length; j++) {
-            const q = P[j], ex = p.x - q.x, ey = p.y - q.y, dd = ex * ex + ey * ey;
-            if (dd < L * L) {
-              ctx.strokeStyle = 'rgba(255,46,84,' + (.2 * (1 - Math.sqrt(dd) / L)).toFixed(3) + ')';
-              ctx.lineWidth = dpr * .8;
-              ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
-            }
-          }
-          if (d < M) {
-            ctx.strokeStyle = 'rgba(0,229,255,' + (.5 * (1 - d / M)).toFixed(3) + ')';
-            ctx.lineWidth = dpr;
-            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mx, my); ctx.stroke();
-          }
-        }
-      }
-      function loop() { draw(); raf = requestAnimationFrame(loop); }
-      addEventListener('pointermove', e => { mx = e.clientX * dpr; my = e.clientY * dpr; }, { passive: true });
-      addEventListener('pointerleave', () => { mx = my = -9999; });
-      addEventListener('resize', size);
-      size(); if (!rm) loop();
-    })();
-
-    // Cursor ring
-    if (fine) {
-      const ring = $('ring'), dot = $('dot');
-      let x = 0, y = 0, rx = 0, ry = 0;
-      addEventListener('pointermove', e => { x = e.clientX; y = e.clientY; dot.style.transform = 'translate(' + x + 'px,' + y + 'px)'; }, { passive: true });
-      (function f() { rx += (x - rx) * .18; ry += (y - ry) * .18; ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px)'; requestAnimationFrame(f); })();
-      document.addEventListener('pointerover', e => { ring.classList.toggle('hov', !!e.target.closest('a,button,input,textarea,.chip,.phead,[data-tilt],.ch')); });
-    }
-
-    // Menu + Dock active tracking
-    const menuList = $('menuList');
-    SECTIONS.forEach(([id, label], i) => {
-      const li = document.createElement('li');
-      li.innerHTML = '<a href="#' + id + '" data-nav style="--i:' + i + '" class="menu-link flex items-baseline gap-4 font-display text-headline-lg md:text-display-lg font-extrabold hover:text-brand-crimson hover:pl-3 transition-all"><small class="font-label text-label-sm text-brand-crimson">0' + (i + 1) + '</small>' + label + '</a>';
-      menuList.appendChild(li);
-    });
-    function setMenu(open) {
-      root.classList.toggle('mopen', open);
-      document.body.classList.toggle('lock', open);
-      $('menuBtn').setAttribute('aria-expanded', open);
-      $('menuTxt').textContent = open ? 'Close' : 'Menu';
-      $('menuIco').textContent = open ? 'close' : 'menu';
-    }
-    $('menuBtn').addEventListener('click', () => setMenu(!root.classList.contains('mopen')));
-    addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-    document.addEventListener('click', e => { if (e.target.closest('[data-nav]')) setMenu(false); });
-
-    const dockIO = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) {
-        $$('#dock a').forEach(a => {
-          const active = a.dataset.dock === e.target.id;
-          a.classList.toggle('bg-brand-crimson', active);
-          a.classList.toggle('text-brand-void', active);
-          a.classList.toggle('text-light-on-surface-variant', !active);
-          a.classList.toggle('dark:text-dark-on-surface-variant', !active);
-        });
-      }
-    }), { rootMargin: '-45% 0px -50% 0px' });
-    $$('section[id]').forEach(s => dockIO.observe(s));
-
-    // Scroll reveal + Count up
-    function countUp(el) {
-      const to = +el.dataset.to, d = +el.dataset.dec || 0, t0 = performance.now();
-      if (rm) { el.textContent = to.toFixed(d); return; }
-      (function f(t) { const p = Math.min((t - t0) / 1500, 1), v = to * (1 - Math.pow(1 - p, 3)); el.textContent = v.toFixed(d); if (p < 1) requestAnimationFrame(f); })(t0);
-    }
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(es => es.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('in');
-        $$('.count', e.target).forEach(countUp);
-        io.unobserve(e.target);
-      }), { threshold: .1, rootMargin: '0px 0px -5% 0px' });
-      $$('[data-r],[data-h]').forEach(n => io.observe(n));
-    } else {
-      $$('[data-r],[data-h]').forEach(n => n.classList.add('in'));
-      $$('.count').forEach(countUp);
-    }
-
-    // Mouse spotlight, 3D tilt, magnetic buttons, hero letter wave
-    if (fine) {
-      $$('.bento-spot').forEach(c => c.addEventListener('pointermove', e => {
-        const r = c.getBoundingClientRect();
-        c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-        c.style.setProperty('--my', (e.clientY - r.top) + 'px');
-      }));
-      $$('[data-tilt]').forEach(t => {
-        t.addEventListener('pointermove', e => {
-          const r = t.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-          t.style.transform = 'perspective(900px) rotateX(' + ((y - .5) * -9).toFixed(2) + 'deg) rotateY(' + ((x - .5) * 11).toFixed(2) + 'deg)';
-          t.style.setProperty('--sx', (x * 100).toFixed(0) + '%');
-        });
-        t.addEventListener('pointerleave', () => { t.style.transform = ''; t.style.setProperty('--sx', '0%'); });
-      });
-      $$('.mag').forEach(m => {
-        m.addEventListener('pointermove', e => {
-          const r = m.getBoundingClientRect();
-          m.style.translate = ((e.clientX - r.left - r.width / 2) * .2).toFixed(1) + 'px ' + ((e.clientY - r.top - r.height / 2) * .28).toFixed(1) + 'px';
-        });
-        m.addEventListener('pointerleave', () => { m.style.translate = ''; });
-      });
-      const hero = $('home'), chs = $$('#name .ch'); let wt = 0, wx = 0, wy = 0;
-      hero.addEventListener('pointermove', e => {
-        wx = e.clientX; wy = e.clientY; if (wt) return;
-        wt = requestAnimationFrame(() => {
-          wt = 0;
-          chs.forEach(c => {
-            const r = c.getBoundingClientRect(), d = Math.hypot(wx - (r.left + r.width / 2), wy - (r.top + r.height / 2)), f = Math.max(0, 1 - d / 220);
-            c.style.setProperty('--wy', (-f * 24).toFixed(1) + 'px');
-            c.style.setProperty('--ws', (1 + f * .15).toFixed(3));
-          });
-        });
-      });
-      hero.addEventListener('pointerleave', () => chs.forEach(c => { c.style.setProperty('--wy', '0px'); c.style.setProperty('--ws', '1'); }));
-    }
-
-    // Projects accordion + filter + search
-    const plist = $('plist'); let pcat = 'all';
-    PROJECTS.forEach((p, i) => {
-      const n = String(i + 1).padStart(2, '0');
-      const row = document.createElement('article');
-      row.className = 'prow border-b-2 border-light-outline-variant dark:border-dark-outline-variant transition-colors hover:bg-light-surface-container/60 dark:hover:bg-dark-surface-container/60';
-      row.dataset.i = i;
-      row.innerHTML =
-        '<button type="button" class="phead w-full grid grid-cols-[44px_1fr_40px] md:grid-cols-[64px_1fr_auto_44px] items-center gap-gutter-md py-gutter-lg px-gutter-sm text-left" aria-expanded="false" aria-controls="pb' + i + '">' +
-          '<span class="font-label text-label-lg text-brand-crimson">' + n + '</span>' +
-          '<span class="font-headline text-title-md md:text-headline-md font-bold">' + esc(p.name) + '</span>' +
-          '<span class="hidden md:flex flex-wrap gap-1.5">' + p.tech.slice(0, 3).map(t => '<span class="px-2.5 py-1 rounded-full font-label text-label-sm border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant">' + esc(t) + '</span>').join('') + '</span>' +
-          '<span class="parrow w-10 h-10 rounded-full border-2 border-light-outline-variant dark:border-dark-outline-variant grid place-items-center font-label text-title-md transition-transform">+</span>' +
-        '</button>' +
-        '<div class="pbody" id="pb' + i + '"><div class="pbi"><div class="pb px-gutter-sm pb-gutter-lg md:pl-20 max-w-3xl space-y-gutter-md">' +
-          '<p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">' + esc(p.desc) + '</p>' +
-          '<div class="flex flex-wrap gap-2">' + p.tech.map(t => '<span class="px-3 py-1 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-brand-cyan">' + esc(t) + '</span>').join('') + '</div>' +
-          '<div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">' +
-            '<a class="font-label text-label-lg text-brand-crimson hover:underline" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">View Project →</a>' +
-            '<button class="clone px-gutter-md py-1.5 rounded-full border-2 border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:border-brand-cyan hover:text-brand-cyan transition-colors" type="button">copy git clone</button>' +
-          '</div>' +
-        '</div></div></div>';
-      row.querySelector('.phead').addEventListener('click', () => toggleRow(row));
-      row.querySelector('.clone').addEventListener('click', () => copyText('git clone ' + p.url, 'Copied: git clone …'));
-      plist.appendChild(row);
-    });
-    const rows = $$('.prow');
-    function toggleRow(row, force) {
-      const open = force ?? !row.classList.contains('open');
-      rows.forEach(r => { r.classList.remove('open'); r.querySelector('.phead').setAttribute('aria-expanded', 'false'); });
-      if (open) { row.classList.add('open'); row.querySelector('.phead').setAttribute('aria-expanded', 'true'); }
-    }
-    function applyProjects() {
-      const q = $('psearch').value.trim().toLowerCase(); let n = 0;
-      rows.forEach((r, i) => {
-        const p = PROJECTS[i];
-        const ok = (pcat === 'all' || p.cats.includes(pcat)) && (!q || (p.name + ' ' + p.desc + ' ' + p.tech.join(' ')).toLowerCase().includes(q));
-        r.hidden = !ok; if (ok) n++;
-      });
-      $('pcount').textContent = 'showing ' + n + ' of ' + PROJECTS.length + ' projects — click a title to open it';
-      let em = $('pempty');
-      if (!n && !em) { em = document.createElement('div'); em.id = 'pempty'; em.className = 'py-gutter-xl font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant'; em.textContent = '// no projects match that search'; plist.appendChild(em); }
-      else if (n && em) em.remove();
-    }
-    $$('.fb').forEach(b => b.addEventListener('click', () => {
-      $$('.fb').forEach(x => {
-        x.classList.remove('bg-brand-crimson', 'text-brand-void', 'border-brand-crimson');
-        x.classList.add('bg-light-surface-container', 'dark:bg-dark-surface-container', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant', 'border-light-outline-variant', 'dark:border-dark-outline-variant');
-      });
-      b.classList.add('bg-brand-crimson', 'text-brand-void', 'border-brand-crimson');
-      b.classList.remove('bg-light-surface-container', 'dark:bg-dark-surface-container', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant', 'border-light-outline-variant', 'dark:border-dark-outline-variant');
-      pcat = b.dataset.f; applyProjects();
-    }));
-    $('psearch').addEventListener('input', applyProjects);
-    function showProject(i) {
-      pcat = 'all'; $('psearch').value = '';
-      $$('.fb').forEach(x => {
-        const isAll = x.dataset.f === 'all';
-        x.classList.toggle('bg-brand-crimson', isAll);
-        x.classList.toggleeRow(row, true);
-      $('projects').scrollIntoView({ behavior: rm ? 'auto' : 'smooth', block: 'start' });
-      setTimeout(() => {
-        row.scrollIntoView({ behavior: rm ? 'auto' : 'smooth', block: 'center' });
-        row.classList.remove('flash'); void row.offsetWidth; row.classList.add('flash');
-      }, 550);
-    }
-    applyProjects(); toggleRow(rows[0], true);
-
-    // Skills -> Projects bridge
-    const MATCH = {
-      'Python': p => p.tech.includes('Python'),
-      'JSON': p => p.tech.includes('JSON'),
-      'OOP': p => p.tech.includes('OOP'),
-      'APIs': p => p.tech.some(t => /api/i.test(t)),
-      'PDF Processing': p => /pdf/i.test(p.tech.join(' ') + ' ' + p.name + ' ' + p.desc)
-    };
-    const NOTE = {
-      'C++': 'Currently learning and using C++ through my college coursework, alongside Data Structures and Algorithms.',
-      'HTML': 'Part of my web development learning — this very site is built with it.',
-      'CSS': 'Part of my web development learning — every animation here is hand-written CSS.',
-      'JavaScript': 'Part of my web development learning — it powers the interactions on this site.',
-      'Git': 'Part of my development tools.',
-      'GitHub': 'Where all my projects live.',
-      'VS Code': 'Part of my development tools.'
-    };
-    $$('.chip').forEach(ch => ch.addEventListener('click', () => {
-      $$('.chip').forEach(x => { x.classList.remove('bg-brand-crimson', 'text-brand-void', 'border-brand-crimson'); });
-      ch.classList.add('bg-brand-crimson', 'text-brand-void', 'border-brand-crimson');
-      const s = ch.dataset.skill, out = $('skout');
-      const hits = MATCH[s] ? PROJECTS.map((p, i) => MATCH[s](p) ? i : -1).filter(i => i >= 0) : [];
-      if (hits.length) {
-        out.innerHTML = '<h3 class="font-headline text-title-md font-bold text-brand-cyan mb-1">' + esc(s) + '</h3><p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-md">Used in ' + hits.length + ' project' + (hits.length > 1 ? 's' : '') + ' — tap one to jump to it:</p><div class="flex flex-wrap gap-2">' +
-          hits.map(i => '<button type="button" class="pp px-3 py-1.5 rounded-full border-2 border-brand-crimson text-brand-crimson font-label text-label-sm hover:bg-brand-crimson hover:text-brand-void transition-colors" data-p="' + i + '">' + esc(PROJECTS[i].name) + '</button>').join('') + '</div>';
-        $$('.pp', out).forEach(b => b.addEventListener('click', () => showProject(+b.dataset.p)));
-      } else {
-        out.innerHTML = '<h3 class="font-headline text-title-md font-bold text-brand-cyan mb-1">' + esc(s) + '</h3><p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">' + (NOTE[s] || '') + '</p>';
-      }
-    }));
-
-    // Scroll progress + Journey spine
-    const prog = $('prog'), up = $('up'), jr = $('jr'), jf = $('jfill'), jd = $$('.jdot');
-    let tick = false;
-    function onScroll() {
-      if (tick) return; tick = true;
-      requestAnimationFrame(() => {
-        tick = false;
-        const st = scrollY, max = root.scrollHeight - innerHeight;
-        prog.style.transform = 'scaleX(' + (max > 0 ? st / max : 0) + ')';
-        up.classList.toggle('opacity-100', st > 700);
-        up.classList.toggle('pointer-events-auto', st > 700);
-        up.classList.toggle('translate-y-0', st > 700);
-        up.classList.toggle('opacity-0', st <= 700);
-        up.classList.toggle('pointer-events-none', st <= 700);
-        up.classList.toggle('translate-y-4', st <= 700);
-        const r = jr.getBoundingClientRect();
-        const p = Math.max(0, Math.min(1, (innerHeight * .62 - r.top) / r.height));
-        jf.style.transform = 'scaleY(' + p.toFixed(4) + ')';
-        jd.forEach(d => {
-          const y = d.parentElement.offsetTop + 40;
-          const on = y <= p * r.height;
-          d.classList.toggle('bg-brand-crimson', on);
-          d.classList.toggle('border-brand-crimson', on);
-        });
-      });
-    }
-    addEventListener('scroll', onScroll, { passive: true });
-    addEventListener('resize', onScroll);
-    onScroll();
-    up.addEventListener('click', () => scrollTo({ top: 0, behavior: rm ? 'auto' : 'smooth' }));
-
-    // Contact form
-    $('copyMail').addEventListener('click', () => copyText(EMAIL, 'Email copied!'));
-    $('cform').addEventListener('submit', async e => {
-      e.preventDefault();
-      if ($('choney').value) return;
-      const n = $('cname').value.trim(), em = $('cemail').value.trim(), m = $('cmsg').value.trim();
-      const btn = $('csend'), st = $('cst'), lab = $('csendT');
-      btn.disabled = true; lab.textContent = 'Sending…'; st.textContent = '';
-      const waitingNotice = setTimeout(() => { st.textContent = 'Still sending… please keep this page open.'; }, 18000);
-      try {
-        const r = await fetch('https://formsubmit.co/ajax/' + EMAIL, {
-          method: 'POST', mode: 'cors', cache: 'no-store',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ name: n, email: em, message: m, _subject: 'Portfolio message from ' + n, _replyto: em, _template: 'table', _captcha: 'false' })
-        });
-        let d = {}; try { d = await r.json(); } catch (_) {}
-        if (!r.ok || String(d.success).toLowerCase() !== 'true') throw new Error(d.message || ('Request failed (' + r.status + ')'));
-        st.className = 'font-label text-label-sm text-brand-emerald';
-        st.textContent = 'Sent! Thanks ' + n + ' — I\'ll get back to you soon.';
-        $('cform').reset(); toast('Message sent!');
-      } catch (err) {
-        const local = location.protocol === 'file:';
-        const why = local ? 'The form can only send when the site is online (not opened as a local file).' : (err && err.message && err.message !== 'Failed to fetch' ? err.message : 'Could not confirm the submission because of a network problem. Please check your inbox before trying again.');
-        const mailto = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Hello from ' + n) + '&body=' + encodeURIComponent(m + '\n\n— ' + n + ' (' + em + ')');
-        st.className = 'font-label text-label-sm text-brand-crimson';
-        st.innerHTML = esc(why) + ' <a href="' + mailto + '" class="underline text-brand-cyan">Send via your email app instead</a>';
-      } finally {
-        clearTimeout(waitingNotice);
-        btn.disabled = false; lab.textContent = 'Send message ↗';
+        ch.replaceWith(frag);
+      }else if(ch.nodeType===1&&ch.tagName!=='BR'){
+        walk(ch,ch.classList.contains('g')?'g':cls);
+        ch.replaceWith(...ch.childNodes);
       }
     });
-  </script>
+  })(el,'');
+}
+$$('[data-h]').forEach(splitWords);
 
+/* ---------- hero name letters ---------- */
+$$('#name .ln').forEach((ln,li)=>{
+  const txt=ln.textContent;ln.textContent='';
+  [...txt].forEach((c,i)=>{
+    const s=document.createElement('span');s.className='ch';s.textContent=c;
+    s.style.setProperty('--i',i+li*5);ln.appendChild(s);
+  });
+});
 
- {
-        clearTimeout(waitingNotice);
-        btn.disabled = false; lab.textContent = &#39;Send message ↗&#39;;
+/* ---------- fit the name on ONE line per row, whatever the font / screen ---------- */
+function fitName(){
+  const n=$('name'),box=n.parentElement,lines=$$('#name .ln');
+  n.style.fontSize='100px';
+  const w=Math.max(...lines.map(l=>l.getBoundingClientRect().width));
+  const avail=box.clientWidth*(innerWidth>1000?.74:1);
+  n.style.fontSize=Math.max(30,Math.min(205,avail/w*100*.98)).toFixed(1)+'px';
+}
+fitName();
+addEventListener('resize',fitName);
+addEventListener('load',fitName);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitName);
+
+/* ---------- text scramble ---------- */
+function scramble(el,text,dur=1100){
+  if(rm){el.textContent=text;return}
+  const pool='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789<>/{}[]#$%&*+=';
+  const t0=performance.now();
+  (function f(t){
+    const p=Math.min((t-t0)/dur,1);let out='';
+    for(let i=0;i<text.length;i++){
+      const c=text[i];
+      if(c===' '||c==='•'){out+=c;continue}
+      out+=(i/text.length<p)?c:pool[Math.random()*pool.length|0];
+    }
+    el.textContent=out;
+    if(p<1)requestAnimationFrame(f);else el.textContent=text;
+  })(t0);
+}
+const rolesEl=$('roles'),ROLES='Programmer • Developer • Tech Enthusiast';
+rolesEl.addEventListener('mouseenter',()=>scramble(rolesEl,ROLES,700));
+
+/* =====================================================
+   PRELOADER → READY
+===================================================== */
+(function(){
+  const pre=$('pre'),pn=$('pn'),pb=$('pb');
+  let seen=false;try{seen=sessionStorage.getItem('pg-pre')}catch(e){}
+  function go(skip){
+    root.classList.add('ready');
+    try{sessionStorage.setItem('pg-pre','1')}catch(e){}
+    if(skip){pre.style.display='none'}else{pre.classList.add('off');setTimeout(()=>{pre.style.display='none'},1000)}
+    setTimeout(()=>scramble(rolesEl,ROLES,1300),skip?900:1100);
+  }
+  if(rm||seen){go(true);return}
+  const t0=performance.now(),D=1250;
+  (function f(t){
+    const p=Math.min((t-t0)/D,1),v=Math.round(100*(1-Math.pow(1-p,2)));
+    pn.textContent=v;pb.style.transform='scaleX('+v/100+')';
+    if(p<1)requestAnimationFrame(f);else setTimeout(()=>go(false),180);
+  })(t0);
+})();
+
+/* =====================================================
+   THEME
+===================================================== */
+function applyTheme(t){
+  root.setAttribute('data-theme',t);
+  $('themeIco').textContent=t==='dark'?'☾':'☀';
+  document.querySelector('meta[name=theme-color]').setAttribute('content',t==='dark'?'#08080c':'#f4efe6');
+  try{localStorage.setItem('pg-theme',t)}catch(e){}
+  window.dispatchEvent(new Event('themechange'));
+}
+$('themeBtn').addEventListener('click',()=>applyTheme(root.getAttribute('data-theme')==='dark'?'light':'dark'));
+$('themeIco').textContent=root.getAttribute('data-theme')==='dark'?'☾':'☀';
+
+/* =====================================================
+   LIVE PARTICLE NETWORK (reacts to cursor)
+===================================================== */
+(function(){
+  const cv=$('bg'),ctx=cv.getContext('2d');
+  let w=0,h=0,dpr=1,P=[],mx=-9999,my=-9999,raf=0,col='255,90,44';
+  const readCol=()=>{col=getComputedStyle(root).getPropertyValue('--a-rgb').trim()||col};
+  function size(){
+    dpr=Math.min(devicePixelRatio||1,2);
+    w=cv.width=Math.floor(innerWidth*dpr);h=cv.height=Math.floor(innerHeight*dpr);
+    cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px';
+    const n=Math.round(Math.min(95,innerWidth*innerHeight/15500));
+    P=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.38*dpr,vy:(Math.random()-.5)*.38*dpr,r:(Math.random()*1.4+.7)*dpr}));
+    if(rm)draw();
+  }
+  function draw(){
+    ctx.clearRect(0,0,w,h);
+    const L=135*dpr,M=210*dpr;
+    for(let i=0;i<P.length;i++){
+      const p=P[i];
+      if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}
+      const dx=mx-p.x,dy=my-p.y,d=Math.hypot(dx,dy);
+      if(d<M&&!rm){p.x+=dx*.0045;p.y+=dy*.0045}
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.2832);ctx.fillStyle='rgba('+col+',.75)';ctx.fill();
+      for(let j=i+1;j<P.length;j++){
+        const q=P[j],ex=p.x-q.x,ey=p.y-q.y,dd=ex*ex+ey*ey;
+        if(dd<L*L){ctx.strokeStyle='rgba('+col+','+(.24*(1-Math.sqrt(dd)/L)).toFixed(3)+')';ctx.lineWidth=dpr*.8;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}
       }
+      if(d<M){ctx.strokeStyle='rgba('+col+','+(.55*(1-d/M)).toFixed(3)+')';ctx.lineWidth=dpr;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(mx,my);ctx.stroke()}
+    }
+  }
+  function loop(){draw();raf=requestAnimationFrame(loop)}
+  addEventListener('pointermove',e=>{mx=e.clientX*dpr;my=e.clientY*dpr},{passive:true});
+  addEventListener('pointerleave',()=>{mx=my=-9999});
+  addEventListener('resize',size);
+  addEventListener('themechange',()=>{readCol();if(rm)draw()});
+  document.addEventListener('visibilitychange',()=>{if(rm)return;if(document.hidden)cancelAnimationFrame(raf);else{cancelAnimationFrame(raf);loop()}});
+  readCol();size();if(!rm)loop();
+})();
+
+/* =====================================================
+   CURSOR RING
+===================================================== */
+if(fine){
+  const ring=$('ring'),dot=$('dot');
+  let x=0,y=0,rx=0,ry=0;
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;dot.style.transform='translate('+x+'px,'+y+'px)'},{passive:true});
+  (function f(){rx+=(x-rx)*.18;ry+=(y-ry)*.18;ring.style.transform='translate('+rx+'px,'+ry+'px)';requestAnimationFrame(f)})();
+  document.addEventListener('pointerover',e=>{ring.classList.toggle('hov',!!e.target.closest('a,button,input,textarea,.chip,.phead,.tilt,.ch'))});
+}
+
+/* =====================================================
+   MENU + RAIL
+===================================================== */
+const menuList=$('menuList'),rail=$('rail');
+SECTIONS.forEach(([id,label],i)=>{
+  const li=document.createElement('li');
+  li.innerHTML='<a href="#'+id+'" data-nav style="--i:'+i+'"><small>0'+(i+1)+'</small>'+label+'</a>';
+  menuList.appendChild(li);
+  const a=document.createElement('a');a.href='#'+id;a.dataset.id=id;a.dataset.nav='';a.setAttribute('aria-label',label);
+  a.innerHTML='<span>'+label+'</span>';rail.appendChild(a);
+});
+function setMenu(open){
+  root.classList.toggle('mopen',open);document.body.classList.toggle('lock',open);
+  $('menuBtn').setAttribute('aria-expanded',open);$('menuTxt').textContent=open?'Close':'Menu';
+}
+$('menuBtn').addEventListener('click',()=>setMenu(!root.classList.contains('mopen')));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-nav]'))setMenu(false)});
+
+const secs=$$('.sec');
+const railIO=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting)$$('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.id===e.target.id));
+}),{rootMargin:'-45% 0px -50% 0px'});
+$$('#home,.sec').forEach(s=>railIO.observe(s));
+
+/* =====================================================
+   REVEAL ON SCROLL + COUNT UP
+===================================================== */
+function countUp(el){
+  const to=+el.dataset.to,d=+el.dataset.dec||0,t0=performance.now();
+  if(rm){el.textContent=to.toFixed(d);return}
+  (function f(t){const p=Math.min((t-t0)/1700,1),v=to*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d);if(p<1)requestAnimationFrame(f)})(t0);
+}
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    e.target.classList.add('in');
+    $$('.count',e.target).forEach(countUp);
+    io.unobserve(e.target);
+  }),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  $$('[data-r],[data-h]').forEach(n=>io.observe(n));
+}else{$$('[data-r],[data-h]').forEach(n=>n.classList.add('in'));$$('.count').forEach(countUp)}
+
+/* =====================================================
+   MOUSE EFFECTS: spotlight, tilt, magnetic, hero wave
+===================================================== */
+if(fine){
+  $$('.card').forEach(c=>c.addEventListener('pointermove',e=>{
+    const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');
+  }));
+  $$('[data-tilt]').forEach(t=>{
+    t.addEventListener('pointermove',e=>{
+      const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      t.style.transform='perspective(900px) rotateX('+((y-.5)*-9).toFixed(2)+'deg) rotateY('+((x-.5)*11).toFixed(2)+'deg) translateZ(0)';
+      t.style.setProperty('--sx',(x*100).toFixed(0)+'%');
     });
-  
+    t.addEventListener('pointerleave',()=>{t.style.transform='';t.style.setProperty('--sx','0%')});
+  });
+  $$('.mag').forEach(m=>{
+    m.addEventListener('pointermove',e=>{
+      const r=m.getBoundingClientRect();
+      m.style.translate=((e.clientX-r.left-r.width/2)*.22).toFixed(1)+'px '+((e.clientY-r.top-r.height/2)*.32).toFixed(1)+'px';
+    });
+    m.addEventListener('pointerleave',()=>{m.style.translate=''});
+  });
+  const hero=$('home'),chs=$$('#name .ch');let wt=0,wx=0,wy=0;
+  hero.addEventListener('pointermove',e=>{
+    wx=e.clientX;wy=e.clientY;if(wt)return;
+    wt=requestAnimationFrame(()=>{wt=0;
+      chs.forEach(c=>{
+        const r=c.getBoundingClientRect(),d=Math.hypot(wx-(r.left+r.width/2),wy-(r.top+r.height/2)),f=Math.max(0,1-d/230);
+        c.style.setProperty('--wy',(-f*28).toFixed(1)+'px');c.style.setProperty('--ws',(1+f*.16).toFixed(3));
+      });
+    });
+  });
+  hero.addEventListener('pointerleave',()=>chs.forEach(c=>{c.style.setProperty('--wy','0px');c.style.setProperty('--ws','1')}));
+}
 
+/* =====================================================
+   PROJECTS
+===================================================== */
+const plist=$('plist');let pcat='all';
+PROJECTS.forEach((p,i)=>{
+  const n=String(i+1).padStart(2,'0');
+  const row=document.createElement('article');
+  row.className='prow';row.dataset.i=i;
+  row.innerHTML=
+    '<button class="phead" aria-expanded="false" aria-controls="pb'+i+'">'+
+      '<span class="pnum">'+n+'</span>'+
+      '<span class="ptitle">'+esc(p.name)+'</span>'+
+      '<span class="ptags">'+p.tech.slice(0,3).map(t=>'<i>'+esc(t)+'</i>').join('')+'</span>'+
+      '<span class="parrow">+</span>'+
+    '</button>'+
+    '<div class="pbody" id="pb'+i+'"><div class="pbi"><div class="pb">'+
+      '<p>'+esc(p.desc)+'</p>'+
+      '<div class="ptech">'+p.tech.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
+      '<div class="pact"><a class="plink" href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">View Project →</a>'+
+      '<button class="clone" type="button">⧉ copy git clone</button></div>'+
+    '</div></div></div>';
+  row.querySelector('.phead').addEventListener('click',()=>toggleRow(row));
+  row.querySelector('.clone').addEventListener('click',()=>copyText('git clone '+p.url,'Copied: git clone …'));
+  plist.appendChild(row);
+});
+const rows=$$('.prow');
+function toggleRow(row,force){
+  const open=force??!row.classList.contains('open');
+  rows.forEach(r=>{r.classList.remove('open');r.querySelector('.phead').setAttribute('aria-expanded','false')});
+  if(open){row.classList.add('open');row.querySelector('.phead').setAttribute('aria-expanded','true')}
+}
+function applyProjects(){
+  const q=$('psearch').value.trim().toLowerCase();let n=0;
+  rows.forEach((r,i)=>{
+    const p=PROJECTS[i];
+    const ok=(pcat==='all'||p.cats.includes(pcat))&&(!q||(p.name+' '+p.desc+' '+p.tech.join(' ')).toLowerCase().includes(q));
+    r.hidden=!ok;if(ok)n++;
+  });
+  $('pcount').textContent='showing '+n+' of '+PROJECTS.length+' projects — click a title to open it';
+  let em=$('pempty');
+  if(!n&&!em){em=document.createElement('div');em.id='pempty';em.className='empty';em.textContent='// no projects match that search';plist.appendChild(em)}
+  else if(n&&em)em.remove();
+}
+$$('.fb').forEach(b=>b.addEventListener('click',()=>{
+  $$('.fb').forEach(x=>x.classList.remove('on'));b.classList.add('on');pcat=b.dataset.f;applyProjects();
+}));
+$('psearch').addEventListener('input',applyProjects);
+function showProject(i){
+  pcat='all';$('psearch').value='';$$('.fb').forEach(x=>x.classList.toggle('on',x.dataset.f==='all'));applyProjects();
+  const row=rows[i];toggleRow(row,true);
+  $('projects').scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});
+  setTimeout(()=>{row.scrollIntoView({behavior:rm?'auto':'smooth',block:'center'});row.classList.remove('flash');void row.offsetWidth;row.classList.add('flash')},650);
+}
+applyProjects();toggleRow(rows[0],true);
 
-</body></html>
+/* =====================================================
+   SKILLS → projects
+===================================================== */
+const MATCH={
+  'Python':p=>p.tech.includes('Python'),
+  'JSON':p=>p.tech.includes('JSON'),
+  'OOP':p=>p.tech.includes('OOP'),
+  'APIs':p=>p.tech.some(t=>/api/i.test(t)),
+  'PDF Processing':p=>/pdf/i.test(p.tech.join(' ')+' '+p.name+' '+p.desc)
+};
+const NOTE={
+  'C++':'Currently learning and using C++ through my college coursework, alongside Data Structures and Algorithms.',
+  'HTML':'Part of my web development learning — this very site is built with it.',
+  'CSS':'Part of my web development learning — every animation here is hand-written CSS.',
+  'JavaScript':'Part of my web development learning — it powers the interactions on this site.',
+  'Git':'Part of my development tools.',
+  'GitHub':'Where all my projects live.',
+  'VS Code':'Part of my development tools.'
+};
+$$('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  $$('.chip').forEach(x=>x.classList.remove('on'));ch.classList.add('on');
+  const s=ch.dataset.skill,out=$('skout');
+  const hits=MATCH[s]?PROJECTS.map((p,i)=>MATCH[s](p)?i:-1).filter(i=>i>=0):[];
+  if(hits.length){
+    out.innerHTML='<h3>'+esc(s)+'</h3><p>Used in '+hits.length+' project'+(hits.length>1?'s':'')+' — tap one to jump to it:</p><div class="pl">'+
+      hits.map(i=>'<button class="pp" data-p="'+i+'">'+esc(PROJECTS[i].name)+'</button>').join('')+'</div>';
+    $$('.pp',out).forEach(b=>b.addEventListener('click',()=>showProject(+b.dataset.p)));
+  }else out.innerHTML='<h3>'+esc(s)+'</h3><p>'+(NOTE[s]||'')+'</p>';
+}));
+
+/* =====================================================
+   SCROLL LOOP: progress, parallax numbers, journey line
+===================================================== */
+const prog=$('prog'),up=$('up'),jr=$('jr'),jf=$('jfill'),jd=$$('.jdot');
+let tick=false;
+function onScroll(){
+  if(tick)return;tick=true;
+  requestAnimationFrame(()=>{
+    tick=false;
+    const st=scrollY,max=root.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(max>0?st/max:0)+')';
+    up.classList.toggle('show',st>700);
+    secs.forEach(s=>{const r=s.getBoundingClientRect();if(r.bottom>-300&&r.top<innerHeight+300)s.style.setProperty('--ps',(r.top*-.1).toFixed(1)+'px')});
+    const r=jr.getBoundingClientRect();
+    const p=Math.max(0,Math.min(1,(innerHeight*.62-r.top)/r.height));
+    jf.style.transform='scaleY('+p.toFixed(4)+')';
+    jd.forEach(d=>{const y=d.parentElement.offsetTop+40;d.classList.toggle('on',y<=p*r.height)});
+  });
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+up.addEventListener('click',()=>scrollTo({top:0,behavior:rm?'auto':'smooth'}));
+
+/* =====================================================
+   CONTACT FORM  (sends to your inbox through FormSubmit)
+===================================================== */
+$('copyMail').addEventListener('click',()=>copyText(EMAIL,'Email copied!'));
+$('cform').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if($('choney').value)return;                       /* spam trap */
+  const n=$('cname').value.trim(),em=$('cemail').value.trim(),m=$('cmsg').value.trim();
+  const btn=$('csend'),st=$('cst'),lab=$('csendT');
+  btn.disabled=true;btn.classList.add('load');lab.textContent='Sending…';st.className='st';st.textContent='';
+  /* Do not abort a slow request: FormSubmit may still be processing it. */
+  const waitingNotice=setTimeout(()=>{
+    st.className='st';
+    st.textContent='Still sending… please keep this page open.';
+  },18000);
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{
+      method:'POST',mode:'cors',cache:'no-store',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({name:n,email:em,message:m,_subject:'Portfolio message from '+n,_replyto:em,_template:'table',_captcha:'false'})
+    });
+    let d={};try{d=await r.json()}catch(_){}
+    if(!r.ok||String(d.success).toLowerCase()!=='true')throw new Error(d.message||('Request failed ('+r.status+')'));
+    st.className='st ok';st.textContent='✔ Sent! Thanks '+n+' — I\'ll get back to you soon.';
+    $('cform').reset();toast('Message sent ✔');
+  }catch(err){
+    const local=location.protocol==='file:';
+    const why=local
+      ?'The form can only send when the site is online (not opened as a local file).'
+      :(err&&err.message&&err.message!=='Failed to fetch'?err.message:'Could not confirm the submission because of a network problem. Please check your inbox before trying again.');
+    const mailto='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hello from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+em+')');
+    st.className='st bad';
+    st.innerHTML=esc(why)+' <a href="'+mailto+'">Send via your email app instead</a>';
+  }finally{
+    clearTimeout(waitingNotice);
+    btn.disabled=false;btn.classList.remove('load');lab.textContent='Send message ↗';
+  }
+});
+</script>
+</body>
+</html>
