@@ -328,7 +328,7 @@ main{overflow-x:clip}
 .mail:hover{text-decoration:underline}
 .copy{display:inline-flex;margin:14px 0 0;font-family:var(--mono);font-size:13px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--mut);transition:.2s}
 .copy:hover{color:var(--c);border-color:var(--c)}
-.cf{display:flex;flex-direction:column;gap:14px;padding:clamp(22px,3vw,36px)}
+.cf{display:flex;flex-direction:column;gap:14px;padding:clamp(22px,3vw,36px);scroll-margin-top:110px}
 .cf h3{font-family:var(--disp);font-size:28px;letter-spacing:-.02em}
 .fld{position:relative}
 .fld input,.fld textarea{width:100%;padding:24px 18px 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);outline:none;resize:vertical;transition:border-color .25s}
@@ -437,6 +437,7 @@ footer a:hover{color:var(--a)}
       <div class="btns hr" style="--d:400">
         <a class="btn p mag" href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         <a class="btn mag" href="#projects" data-nav>Explore My Work ↓</a>
+        <a class="btn mag" href="#cform" data-nav>Contact Me ↓</a>
       </div>
     </div>
   </div>
@@ -659,6 +660,22 @@ const EMAIL='cool.vishalgupta333@gmail.com';
 
 /* ADD MORE PROJECTS HERE — just copy one block */
 const PROJECTS=[
+  {name:'UNIVERSAL QUICKDROP',
+   desc:'A QR-paired, local-network file and text sharing tool designed to move content directly between Windows and Android devices without relying on cloud storage or messaging apps.',
+   tech:['Python','FastAPI','QR Pairing','File Transfer'],cats:['automation','api'],
+   url:'https://github.com/PRANJALxDEVxAI/Universal-QuickDrop.git'},
+  {name:'PC COMPANION — MOBILE AS DOCK',
+   desc:'A self-hosted PC companion and Android dock system with a live dashboard for system metrics, app launching, media and volume controls, and real-time communication.',
+   tech:['Python','FastAPI','WebSockets','Android'],cats:['automation','api'],
+   url:'https://github.com/PRANJALxDEVxAI/PC-COMPANION-MOBILE-AS-DOCK-SYSTEM-.git'},
+  {name:'LOG ANALYZER',
+   desc:'A desktop log-analysis tool that parses log files, highlights errors and recurring issues, and exports structured JSON or CSV reports.',
+   tech:['Python','CustomTkinter','Log Parsing','JSON/CSV'],cats:['cli','automation'],
+   url:'https://github.com/PRANJALxDEVxAI/log-analyzer.git'},
+  {name:'API HEALTH MONITOR',
+   desc:'A Python desktop application for monitoring API endpoints, checking availability and response times, and running configurable background health checks.',
+   tech:['Python','CustomTkinter','REST API','Monitoring'],cats:['api','automation'],
+   url:'https://github.com/PRANJALxDEVxAI/api-health-monitor.git'},
   {name:'EMAIL AUTOMATION',
    desc:'A Python-based email automation tool using Gmail SMTP with support for CC, BCC, multiple attachments, and secure environment-based credentials.',
    tech:['Python','Automation','API'],cats:['automation','api'],
@@ -1071,26 +1088,30 @@ $('cform').addEventListener('submit',async e=>{
   const n=$('cname').value.trim(),em=$('cemail').value.trim(),m=$('cmsg').value.trim();
   const btn=$('csend'),st=$('cst'),lab=$('csendT');
   btn.disabled=true;btn.classList.add('load');lab.textContent='Sending…';st.className='st';st.textContent='';
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),18000);
   try{
     const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{
-      method:'POST',
+      method:'POST',mode:'cors',cache:'no-store',signal:controller.signal,
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({name:n,email:em,message:m,_subject:'Portfolio message from '+n,_replyto:em,_template:'table',_captcha:'false'})
     });
     let d={};try{d=await r.json()}catch(_){}
-    if(!r.ok||d.success===false||String(d.success)==='false')throw new Error(d.message||('Request failed ('+r.status+')'));
+    if(!r.ok||String(d.success).toLowerCase()!=='true')throw new Error(d.message||('Request failed ('+r.status+')'));
     st.className='st ok';st.textContent='✔ Sent! Thanks '+n+' — I\'ll get back to you soon.';
     $('cform').reset();toast('Message sent ✔');
   }catch(err){
     const local=location.protocol==='file:';
     const why=local
       ?'The form can only send when the site is online (not opened as a local file).'
-      :(err&&err.message&&err.message!=='Failed to fetch'?err.message:'Network problem or form not activated yet.');
+      :(err&&err.name==='AbortError'?'The request timed out. Please try again or use the email link below.':(err&&err.message&&err.message!=='Failed to fetch'?err.message:'Network problem or form not activated yet.'));
     const mailto='mailto:'+EMAIL+'?subject='+encodeURIComponent('Hello from '+n)+'&body='+encodeURIComponent(m+'\n\n— '+n+' ('+em+')');
     st.className='st bad';
     st.innerHTML=esc(why)+' <a href="'+mailto+'">Send via your email app instead</a>';
+  }finally{
+    clearTimeout(timeout);
+    btn.disabled=false;btn.classList.remove('load');lab.textContent='Send message ↗';
   }
-  btn.disabled=false;btn.classList.remove('load');lab.textContent='Send message ↗';
 });
 </script>
 </body>
