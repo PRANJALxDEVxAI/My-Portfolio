@@ -1,0 +1,395 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Pranjal Gupta</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#4CD7F6',
+        'on-secondary': '#003640',
+        'secondary-container': '#03B5D3',
+        'on-secondary-container': '#001F26',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#141120',
+        'on-background': '#E7DFF4',
+        'surface': '#141120',
+        'surface-dim': '#0F0C1A',
+        'surface-bright': '#3B3747',
+        'surface-container-lowest': '#0F0C1A',
+        'surface-container-low': '#1D1928',
+        'surface-container': '#211D2D',
+        'surface-container-high': '#2B2837',
+        'surface-container-highest': '#363243',
+        'on-surface': '#E7DFF4',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E7DFF4',
+        'inverse-on-surface': '#1D1928',
+        'inverse-primary': '#732EE4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '140ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .glass-panel { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+  <div id="top" class="min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Glassmorphic Top Nav -->
+    <header class="sticky top-0 z-40 glass-panel bg-surface-container-lowest/80 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-mono text-mono-md text-secondary hover:text-primary transition-colors duration-state-change">&lt;PRANJAL/&gt;</a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="index.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Home</a>
+          <a href="about.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">About</a>
+          <a href="projects.html" class="text-label-lg text-secondary font-medium">Projects</a>
+          <a href="Journey.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Journey</a>
+          <a href="contact.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Contact</a>
+        </nav>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="open-cmd-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">search</span>
+            <span>Quick Jump</span>
+            <span class="font-mono text-mono-sm text-outline">⌘K</span>
+          </button>
+          <a href="https://github.com/PRANJALxDEVxAI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change">
+            <span>GitHub</span>
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </div>
+    <nav aria-label="Mobile navigation" class="md:hidden flex justify-center flex-wrap gap-gutter-md pb-gutter-sm">
+          <a href="index.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Home</a>
+          <a href="about.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">About</a>
+          <a href="projects.html" class="text-label-lg text-secondary font-medium">Projects</a>
+          <a href="Journey.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Journey</a>
+          <a href="contact.html" class="text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Projects Scene with Centered 3D Orbital Data-Grid -->
+    <main class="relative flex-1 overflow-hidden bg-surface-container-lowest">
+      <canvas id="bg-canvas" aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+      <div class="relative z-10 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-mono-sm text-secondary">// MY_WORK</span>
+            <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-on-surface mt-gutter-xs">Things I&#39;ve built</h1>
+            <p class="text-body-md text-on-surface-variant">A collection of my programming projects and experiments</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter projects">
+            <button type="button" data-cat="All" aria-pressed="true" class="cat-chip px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary font-label text-label-sm">All</button>
+            <button type="button" data-cat="AI" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm hover:border-secondary">AI</button>
+            <button type="button" data-cat="Automation" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm hover:border-secondary">Automation</button>
+            <button type="button" data-cat="API" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm hover:border-secondary">API</button>
+            <button type="button" data-cat="CLI" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm hover:border-secondary">CLI</button>
+            <button type="button" data-cat="OOP" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm hover:border-secondary">OOP</button>
+            <span id="project-count" class="font-mono text-mono-sm text-secondary ml-gutter-sm tabular-nums">16 of 16</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <div id="project-grid" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm"></div>
+
+          <article id="spotlight-card" class="lg:col-span-5 lg:sticky lg:top-24 glass-panel rounded-lg bg-surface-container/90 border border-secondary p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span id="spot-num" class="font-mono text-mono-md text-secondary">PROJECT 01</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-mono text-mono-sm">ACTIVE</span>
+            </div>
+            <h2 id="spot-title" class="font-headline text-headline-md text-on-surface">UNIVERSAL QUICKDROP</h2>
+            <p id="spot-desc" class="text-body-md text-on-surface-variant text-pretty"></p>
+            <div id="spot-tags" class="flex flex-wrap gap-gutter-xs"></div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+              <a id="spot-link" href="https://github.com/PRANJALxDEVxAI/Universal-QuickDrop.git" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-secondary text-on-secondary font-label text-label-sm hover:opacity-90 transition-opacity">
+                <span>View Project</span>
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+              <button id="copy-clone-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-mono text-mono-sm hover:border-secondary transition-colors">
+                <span class="material-symbols-outlined text-label-lg text-secondary" aria-hidden="true">content_copy</span>
+                <span id="copy-clone-label">copy git clone</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <p class="text-body-md text-on-surface-variant">© 2026 Pranjal Gupta · Built with HTML, CSS &amp; JavaScript</p>
+        <a href="Journey.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-label-sm text-secondary hover:border-secondary">
+          <span>Next: Journey &amp; Academics</span>
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+
+    <div id="cmd-modal" hidden class="fixed inset-0 z-50 flex items-start justify-center pt-section px-gutter-md bg-surface-container-lowest/80 glass-panel">
+      <div class="w-full max-w-lg rounded-lg bg-surface-container border border-secondary p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-outline-variant">
+          <span class="font-mono text-mono-md text-secondary">Quick Jump · Pages</span>
+          <button id="close-cmd-btn" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-label-sm text-on-surface">Esc</button>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="index.html" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container-low hover:border-secondary border border-outline-variant text-body-md text-on-surface">01 · Home (3D Ringed Orb)</a>
+          <a href="about.html" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container-low hover:border-secondary border border-outline-variant text-body-md text-on-surface">02 · About &amp; Skills (Neural Mesh)</a>
+          <a href="projects.html" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container-low hover:border-secondary border border-outline-variant text-body-md text-on-surface">03 · 16 Projects (Orbital Grid)</a>
+          <a href="Journey.html" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container-low hover:border-secondary border border-outline-variant text-body-md text-on-surface">04 · Journey, Academics &amp; Goals (Quantum Wave)</a>
+          <a href="contact.html" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container-low hover:border-secondary border border-outline-variant text-body-md text-on-surface">05 · Contact (Signal Waves)</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Centered Three.js 3D Deep-Space Orbital Gyroscope (UI-Synced, Calm Pace)
+    (function () {
+      const canvas = document.getElementById("bg-canvas");
+      if (typeof THREE === "undefined") return;
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: "high-performance" });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(44, 1, 0.1, 120);
+      camera.position.set(0, 0, 11.8);
+
+      function resize() {
+        const w = canvas.clientWidth || window.innerWidth || 1280;
+        const h = canvas.clientHeight || window.innerHeight || 800;
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+      window.addEventListener("resize", resize);
+      resize();
+
+      const gyroGroup = new THREE.Group();
+      scene.add(gyroGroup);
+
+      const core = new THREE.Mesh(
+        new THREE.OctahedronGeometry(0.95, 1),
+        new THREE.MeshBasicMaterial({ color: 0x4cd7f6, wireframe: true, transparent: true, opacity: 0.28 })
+      );
+      gyroGroup.add(core);
+
+      const g1 = new THREE.Mesh(new THREE.TorusGeometry(2.5, 0.012, 12, 100), new THREE.MeshBasicMaterial({ color: 0x4cd7f6, transparent: true, opacity: 0.38 }));
+      const g2 = new THREE.Mesh(new THREE.TorusGeometry(3.6, 0.01, 12, 100), new THREE.MeshBasicMaterial({ color: 0xd2bbff, transparent: true, opacity: 0.26 }));
+      g1.rotation.set(0.8, 0.3, 0); g2.rotation.set(-0.6, 0.9, 0.2);
+      gyroGroup.add(g1, g2);
+
+      // Wide sparse deep-space stars
+      const pCount = 200;
+      const pos = new Float32Array(pCount * 3);
+      for (let i = 0; i < pCount; i++) {
+        const r = 2.8 + (i % 8) * 1.1;
+        const a = (i / pCount) * Math.PI * 2;
+        pos[i * 3] = Math.cos(a) * r;
+        pos[i * 3 + 1] = ((i % 11) - 5) * 0.85;
+        pos[i * 3 + 2] = Math.sin(a) * r - 1.5;
+      }
+      const pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+      const pts = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xd2bbff, size: 0.04, transparent: true, opacity: 0.55 }));
+      gyroGroup.add(pts);
+
+      let tx = 0, ty = 0, cx = 0, cy = 0, scrollRatio = 0, impulse = 0, targetYaw = 0;
+      window.addEventListener("mousemove", (e) => {
+        tx = (e.clientX / window.innerWidth - 0.5) * 2;
+        ty = (e.clientY / window.innerHeight - 0.5) * 2;
+      });
+      window.addEventListener("scroll", () => {
+        const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        scrollRatio = window.scrollY / max;
+      }, { passive: true });
+      window.__gyroPulse = function (yawDelta) {
+        impulse = 0.75;
+        targetYaw += (yawDelta || 0.6) * 0.5;
+      };
+
+      const clock = new THREE.Clock();
+      function animate() {
+        const dt = Math.min(clock.getDelta(), 0.05);
+        cx += (tx - cx) * 0.035;
+        cy += (ty - cy) * 0.035;
+        impulse *= 0.94;
+
+        camera.position.x = cx * 0.85;
+        camera.position.y = -cy * 0.6 - scrollRatio * 0.8;
+        camera.position.z = 11.8 - scrollRatio * 1.0 - impulse * 0.3;
+        camera.lookAt(0, 0, 0);
+
+        const s = 1 + impulse * 0.08;
+        gyroGroup.scale.set(s, s, s);
+        gyroGroup.rotation.y += dt * 0.05 + (targetYaw - gyroGroup.rotation.y) * 0.025;
+        gyroGroup.rotation.x = cy * 0.22 + scrollRatio * 0.4;
+        g1.rotation.x += dt * (0.09 + impulse * 0.2);
+        g2.rotation.y -= dt * (0.07 + impulse * 0.2);
+        core.rotation.y -= dt * 0.12;
+
+        renderer.render(scene, camera);
+        requestAnimationFrame(animate);
+      }
+      animate();
+    })();
+
+    const PROJECTS = [
+      { num: "01", title: "UNIVERSAL QUICKDROP", tags: ["Python", "FastAPI", "QR Pairing", "File Transfer"], cats: ["API", "Automation"], desc: "A QR-paired, local-network file and text sharing tool designed to move content directly between Windows and Android devices without relying on cloud storage or messaging apps.", url: "https://github.com/PRANJALxDEVxAI/Universal-QuickDrop.git" },
+      { num: "02", title: "PC COMPANION — MOBILE AS DOCK", tags: ["Python", "FastAPI", "WebSockets", "Android"], cats: ["API", "Automation"], desc: "A self-hosted PC companion and Android dock system with a live dashboard for system metrics, app launching, media and volume controls, and real-time communication.", url: "https://github.com/PRANJALxDEVxAI/PC-COMPANION-MOBILE-AS-DOCK-SYSTEM-.git" },
+      { num: "03", title: "LOG ANALYZER", tags: ["Python", "CustomTkinter", "Log Parsing", "JSON/CSV"], cats: ["Automation"], desc: "A desktop log-analysis tool that parses log files, highlights errors and recurring issues, and exports structured JSON or CSV reports.", url: "https://github.com/PRANJALxDEVxAI/log-analyzer.git" },
+      { num: "04", title: "API HEALTH MONITOR", tags: ["Python", "CustomTkinter", "REST API", "Monitoring"], cats: ["API", "Automation"], desc: "A Python desktop application for monitoring API endpoints, checking availability and response times, and running configurable background health checks.", url: "https://github.com/PRANJALxDEVxAI/api-health-monitor.git" },
+      { num: "05", title: "EMAIL AUTOMATION", tags: ["Python", "Automation", "API"], cats: ["Automation", "API"], desc: "A Python-based email automation tool using Gmail SMTP with support for CC, BCC, multiple attachments, and secure environment-based credentials.", url: "https://github.com/PRANJALxDEVxAI/email-automation-gmail-smtp.git" },
+      { num: "06", title: "FRIDAY AI ASSISTANT", tags: ["Python", "AI", "Automation"], cats: ["AI", "Automation"], desc: "A Python-based personal AI voice assistant inspired by JARVIS/FRIDAY, combining speech recognition, Gemini AI, text-to-speech, persistent conversation history, and a real-time sci-fi desktop interface.", url: "https://github.com/PRANJALxDEVxAI/FRIDAY-AI-Personal-Voice-Assistant.git" },
+      { num: "07", title: "DISCORD CHATBOT", tags: ["Python", "OpenAI API", "Discord"], cats: ["AI", "API"], desc: "An AI-powered Discord bot built with Python and the OpenAI API for answering questions and assisting users in real time.", url: "https://github.com/PRANJALxDEVxAI/discord-ai-bot-openai.git" },
+      { num: "08", title: "PDF TOOLKIT", tags: ["Python", "PyPDF", "CLI"], cats: ["CLI"], desc: "A command-line PDF Toolkit built with Python and PyPDF featuring PDF merging, splitting, rotation, text extraction, and metadata viewing.", url: "https://github.com/PRANJALxDEVxAI/pdf-toolkit-python.git" },
+      { num: "09", title: "EXPENSE TRACKER", tags: ["Python", "OOP", "JSON"], cats: ["OOP", "CLI"], desc: "A command-line Expense Tracker built with Python using Object-Oriented Programming (OOP) and JSON storage. Manage daily expenses with features like add, update, delete, search, and persistent data saving.", url: "https://github.com/PRANJALxDEVxAI/expense-tracker-python.git" },
+      { num: "10", title: "BANK MANAGEMENT SYSTEM", tags: ["Python", "OOP", "JSON"], cats: ["OOP", "CLI"], desc: "A menu-driven Python bank management system using Object-Oriented Programming and JSON-based data persistence.", url: "https://github.com/PRANJALxDEVxAI/bank-management-system.git" },
+      { num: "11", title: "SECURITY MANAGER", tags: ["Python", "JSON", "OOP"], cats: ["OOP", "CLI"], desc: "A secure command-line password manager built with Python that stores, retrieves, updates, and manages user credentials using JSON-based persistent storage.", url: "https://github.com/PRANJALxDEVxAI/password-vault-python.git" },
+      { num: "12", title: "OS MODULE REMINDING SYSTEM", tags: ["Python", "OS Module"], cats: ["Automation"], desc: "A Python application that reminds users to drink water at regular intervals to promote healthy hydration habits.", url: "https://github.com/PRANJALxDEVxAI/water-drinking-reminder-python.git" },
+      { num: "13", title: "NEWS API INTEGRATION", tags: ["Python", "API", "JSON"], cats: ["API"], desc: "A Python application that fetches and displays the latest news articles using a News API in an organised manner.", url: "https://github.com/PRANJALxDEVxAI/news-app-python.git" },
+      { num: "14", title: "AI-DOCUMENT-INTELLIGENCE", tags: ["Python", "AUTOMATION", "RAG/API"], cats: ["AI", "Automation", "API"], desc: "A beginner-built RAG system that answers questions about PDF documents using semantic search, embeddings, and Google Gemini.", url: "https://github.com/PRANJALxDEVxAI/AI-DOCUMENT-INTELLIGENCE.git" },
+      { num: "15", title: "SMART-FILE-ORGANISER-(ADVANCED)", tags: ["Python", "OS", "AUTOMATION"], cats: ["Automation", "CLI"], desc: "Python CLI tool that organizes your Downloads folder by file type, date, or custom rules, with preview mode and undo.", url: "https://github.com/PRANJALxDEVxAI/SMART-FILE-ORGANISER-ADVANCED-.git" },
+      { num: "16", title: "NETFUSE — MULTI-NETWORK SPEED AGGREGATOR", tags: ["Python", "Networking", "Downloads"], cats: ["Automation"], desc: "An experimental Windows download manager that splits downloads into chunks across Wi-Fi, Ethernet and USB tethering, with retry and resume.", url: "https://github.com/PRANJALxDEVxAI/NetFuse-Multi-Network-Speed-Aggregator.git" }
+    ];
+
+    let activeCat = "All", selectedNum = "01";
+    const gridEl = document.getElementById("project-grid"), countEl = document.getElementById("project-count");
+    const spotNum = document.getElementById("spot-num"), spotTitle = document.getElementById("spot-title");
+    const spotDesc = document.getElementById("spot-desc"), spotTags = document.getElementById("spot-tags");
+    const spotLink = document.getElementById("spot-link"), copyBtn = document.getElementById("copy-clone-btn"), copyLbl = document.getElementById("copy-clone-label");
+
+    function renderSpotlight(p) {
+      if (!p) return;
+      selectedNum = p.num; spotNum.textContent = `PROJECT ${p.num}`; spotTitle.textContent = p.title;
+      spotDesc.textContent = p.desc; spotLink.href = p.url;
+      spotTags.innerHTML = p.tags.map(t => `<span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant font-mono text-mono-sm text-primary">${t}</span>`).join("");
+      copyLbl.textContent = "copy git clone";
+    }
+    function renderGrid() {
+      const filtered = PROJECTS.filter(p => activeCat === "All" || p.cats.includes(activeCat));
+      countEl.textContent = `${filtered.length} of ${PROJECTS.length}`;
+      if (filtered.length && !filtered.some(p => p.num === selectedNum)) renderSpotlight(filtered[0]);
+      gridEl.innerHTML = filtered.map(p => {
+        const active = p.num === selectedNum;
+        const cls = active ? "bg-surface-container border-secondary" : "glass-panel bg-surface-container-low/80 border-outline-variant hover:border-primary";
+        return `<button type="button" data-proj="${p.num}" class="proj-card text-left rounded-md border p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ${cls}">
+          <div class="flex items-center justify-between gap-gutter-sm"><span class="font-mono text-mono-sm text-secondary">${p.num}</span><span class="font-mono text-mono-sm text-primary">${p.tags[0]}</span></div>
+          <h3 class="font-headline text-title-md text-on-surface">${p.title}</h3>
+        </button>`;
+      }).join("");
+      gridEl.querySelectorAll(".proj-card").forEach(btn => btn.addEventListener("click", () => {
+        renderSpotlight(PROJECTS.find(p => p.num === btn.dataset.proj));
+        renderGrid();
+        if (window.__gyroPulse) window.__gyroPulse(0.75);
+      }));
+    }
+    document.querySelectorAll(".cat-chip").forEach(btn => btn.addEventListener("click", () => {
+      activeCat = btn.dataset.cat;
+      if (window.__gyroPulse) window.__gyroPulse(1.4);
+      document.querySelectorAll(".cat-chip").forEach(c => {
+        const on = c === btn; c.setAttribute("aria-pressed", on ? "true" : "false");
+        c.className = on ? "cat-chip px-gutter-md py-gutter-xs rounded-full bg-secondary text-on-secondary font-label text-label-sm" : "cat-chip px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm hover:border-secondary";
+      });
+      renderGrid();
+    }));
+    copyBtn.addEventListener("click", () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(`git clone ${spotLink.href}`).catch(() => {});
+      if (window.__gyroPulse) window.__gyroPulse(0.5);
+      copyLbl.textContent = "copied!"; setTimeout(() => { copyLbl.textContent = "copy git clone"; }, 1800);
+    });
+    const cmdModal = document.getElementById("cmd-modal");
+    document.getElementById("open-cmd-btn").addEventListener("click", () => { cmdModal.hidden = false; });
+    document.getElementById("close-cmd-btn").addEventListener("click", () => { cmdModal.hidden = true; });
+    window.addEventListener("keydown", (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); cmdModal.hidden = !cmdModal.hidden; }
+      else if (e.key === "Escape") cmdModal.hidden = true;
+    });
+    renderSpotlight(PROJECTS[0]); renderGrid();
+  </script>
+
+
+</body></html>

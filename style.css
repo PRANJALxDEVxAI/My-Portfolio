@@ -1,0 +1,8 @@
+/* Shared readability layer for all pages */
+#bg-canvas{position:fixed!important;inset:0;width:100%!important;height:100%!important;opacity:.7;pointer-events:none}
+main .glass-panel,main [class*="bg-surface-dim/"]{background-color:rgba(20,17,32,.93)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+main h1,main h2,main h3,main>div>p{text-shadow:0 2px 12px #0f0c1a}
+main p,main li{line-height:1.65}
+.orb-stage{position:relative;height:clamp(320px,55vw,520px)}
+.orb-stage #bg-canvas{position:absolute!important;opacity:1}
+:focus-visible{outline:2px solid #4cd7f6;outline-offset:3px}
